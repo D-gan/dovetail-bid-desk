@@ -44,3 +44,21 @@ Good fits with no published email, so they're left off: Hamm Infrastructure (pri
 
 - **Hilton Brothers Contracting**: Notion says "Draft ready", but Devin's Sent folder shows an email already sent to trevorh@hiltonbrothers.ca. Kept off, and the Notion row is out of date.
 - I found no earlier sent mail to any of the 6 send firms or the optional firms.
+
+## Drafted Dec 10 (Gmail drafts in devin@getdovetailai.com, brief attached, not sent)
+
+Devin approved: all optional firms, the national firm (Standard General), and both contacts where a firm has two.
+
+1. Pidherney's Inc.: tender.info@pidherneys.com
+2. O'Leary Excavating: jcummings@olearyexcavating.com
+3. T.A. Excavating: t.ta@telus.net
+4. Standard General Calgary (Colas): jeff.gordon@standardgeneral.ca (APC AB-2026-07873 list)
+5. Canadian Dewatering: rbenoit@canadiandewatering.com
+6. Southwestern Flowtech: kelsey@sfeglobal.com
+7. United Utilities: estimating@unitedutilities.ca
+8. Slimdor Contracting: joe.berard@slimdor.com
+9. North Star Contracting: dhull@northstarcontracting.ca + cdelay@northstarcontracting.ca (both APC public lists)
+10. KLS Earthworks & Environmental: tpowell@klsearthworks.com (owner; published on the CCAB directory profile, ccab.com/?p=2510)
+11. GS Construction: mark.wright@gsconstruction.ca
+
+No published email was found for Hamm Infrastructure or Kaon Infrastructure, so neither got a draft.
