@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bid Brief · 41 Ave SW over Hwy 2 · AB-2026-07987</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Dovetail AI brand tokens (from the Bid Desk flyer). Do not change these per brief. */
+:root{
+  --ink:#1A1814; --paper:#F4EFE6; --gold:#C8A661; --gold-dk:#9C7C3C; --tan:#E6D6B0;
+  --body:#3A352D; --muted:#6E675B; --muted2:#ADA491; --rule:rgba(26,24,20,.2);
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Onest","Helvetica Neue",Arial,sans-serif;
+}
+@page{size:Letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#d9d3c7}
+body{font-family:var(--sans);color:var(--body);font-size:10.2px;line-height:1.42;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:816px;height:1056px;background:var(--paper);margin:0 auto 24px;position:relative;overflow:hidden;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto;margin-bottom:0}
+@media print{html,body{background:var(--paper)}.page{margin:0}}
+.inner{position:absolute;inset:0 0 44px 0;padding:0 48px;display:flex;flex-direction:column}
+
+/* Header band */
+.band{background:var(--ink);color:var(--paper);margin:0 -48px;padding:22px 48px 20px;display:flex;gap:18px;align-items:stretch;position:relative}
+.band svg.mark{position:absolute;right:34px;top:0;height:100%;width:90px;opacity:.9}
+.band .txt{flex:1;padding-right:120px}
+.wordmark{font-family:var(--serif);font-size:17px;letter-spacing:.01em;color:var(--paper)}
+.wordmark i{color:var(--gold);font-style:italic}
+.kicker{font-size:9.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-top:10px}
+h1{font-family:var(--serif);font-weight:400;font-size:27px;line-height:1.12;color:var(--paper);margin-top:4px}
+.sub{color:var(--muted2);font-size:10.5px;margin-top:6px}
+.band.slim{padding:14px 48px 12px}
+.band.slim h1{font-size:18px;margin-top:2px}
+.band.slim svg.mark{width:56px}
+
+/* Facts strip */
+.facts{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid var(--rule);margin:0 -48px;padding:0 48px;background:var(--tan)}
+.facts div{padding:9px 10px 8px 0;border-right:1px solid var(--rule);margin-right:10px}
+.facts div:last-child{border-right:0;margin-right:0}
+.facts b{display:block;font-size:8.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dk)}
+.facts span{display:block;font-family:var(--serif);font-size:13.5px;color:var(--ink);line-height:1.2;margin-top:2px}
+.facts em{font-style:normal;font-size:9px;color:var(--muted)}
+
+/* Sections */
+section{margin-top:13px}
+.label{font-size:9.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dk);display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.label:after{content:"";flex:1;height:1px;background:var(--rule)}
+.lede{font-family:var(--serif);font-size:14px;line-height:1.35;color:var(--ink)}
+p+p{margin-top:4px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+ol.num{list-style:none;counter-reset:n}
+ol.num li{counter-increment:n;position:relative;padding-left:20px;margin-top:4px}
+ol.num li:before{content:counter(n);position:absolute;left:0;top:0;font-family:var(--serif);font-size:13px;line-height:1.1;color:var(--gold-dk)}
+ol.num li b{color:var(--ink)}
+ul.dash{list-style:none}
+ul.dash li{position:relative;padding-left:12px;margin-top:2px}
+ul.dash li:before{content:"";position:absolute;left:0;top:6px;width:6px;height:1px;background:var(--gold-dk)}
+.ref{color:var(--muted);font-size:8.8px;white-space:nowrap}
+.check{display:inline-block;font-size:8px;font-weight:700;letter-spacing:.1em;color:var(--paper);background:var(--gold-dk);padding:0 4px;border-radius:2px;vertical-align:1px}
+
+/* Tables */
+table{width:100%;border-collapse:collapse}
+th{font-size:8.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:left;padding:3px 6px 3px 0;border-bottom:1px solid var(--ink)}
+td{padding:4px 6px 4px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td.w{font-family:var(--serif);font-size:13px;color:var(--ink);white-space:nowrap;width:44px}
+td.k{color:var(--ink);font-weight:600;width:34%}
+
+/* Fit self-check (outreach mode) */
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--rule);background:#fff8}
+.fit>div{padding:9px 12px}
+.fit>div+div{border-left:1px solid var(--rule)}
+.fit h4{font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:3px}
+.fit .yes h4{color:#4E6B3A}.fit .no h4{color:#8A3B2E}
+.fit li{list-style:none;position:relative;padding-left:15px;margin-top:2px}
+.fit .yes li:before{content:"\2713";position:absolute;left:0;color:#4E6B3A;font-weight:700}
+.fit .no li:before{content:"\2715";position:absolute;left:0;color:#8A3B2E;font-weight:700}
+
+/* The call (client mode only) */
+.call{display:flex;gap:16px;align-items:center;border:1px solid var(--ink);padding:10px 14px;background:#fff8}
+.call .verdict{font-family:var(--serif);font-size:22px;color:var(--ink);white-space:nowrap}
+.call .score{font-family:var(--serif);font-size:30px;color:var(--gold-dk);white-space:nowrap}
+.call .score small{font-size:13px;color:var(--muted)}
+
+/* Questions box */
+.qs{background:var(--ink);color:var(--paper);padding:10px 14px 11px;margin-top:5px}
+.qs .due{font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:2px}
+.qs ol.num li:before{color:var(--gold)}
+.qs ol.num li b{color:var(--paper)}
+.qs .ref{color:var(--muted2)}
+
+/* CTA + footer */
+.cta{margin-top:auto;border-top:1px solid var(--ink);padding-top:8px;display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.cta .pitch{font-family:var(--serif);font-size:13px;color:var(--ink)}
+.cta .pitch i{color:var(--gold-dk)}
+.cta .contact{font-size:9.5px;color:var(--muted);text-align:right;white-space:nowrap}
+.note{font-size:8.6px;color:var(--muted);margin-top:5px;line-height:1.35}
+footer{position:absolute;left:48px;right:48px;bottom:16px;display:flex;justify-content:space-between;font-size:8.5px;color:var(--muted);letter-spacing:.04em;border-top:1px solid var(--rule);padding-top:6px}
+footer b{color:var(--gold-dk);font-weight:600}
+</style>
+</head>
+<body>
+<div class="page">
+ <div class="inner">
+  <div class="band">
+   <svg class="mark" preserveAspectRatio="none" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg"><path d="M 110 0 L 110 90 L 145 72 L 145 148 L 110 130 L 110 220" stroke="#C8A661" stroke-width="1.4" fill="none" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+   <div class="txt">
+    <div class="wordmark">Dovetail <i>ai</i></div>
+    <div class="kicker">Bid Brief · Tender</div>
+    <h1>41 Ave SW over Hwy 2: Bridge Rehabilitation</h1>
+    <div class="sub">Alberta Transportation and Economic Corridors · Edmonton · APC AB-2026-07987 (TND0024680) · Read Dec 10, 2026</div>
+   </div>
+  </div>
+
+  <div class="facts">
+   <div><b>Closes</b><span>Tue Jan 19, 2027</span><em>2:01 pm, by email</em></div>
+   <div><b>Questions by</b><span>Thu Jan 14</span><em>4:30 pm, hieu.tran@gov.ab.ca</em></div>
+   <div><b>Site visit</b><span>None listed</span><em>no pre-tender meeting</em></div>
+   <div><b>Owner's estimate</b><span>Not published</span><em>none in package</em></div>
+   <div><b>Build window</b><span>Apr 1 to Aug 15</span><em>2027, Bridge Only Contract</em></div>
+  </div>
+
+  <section>
+   <div class="label">In one paragraph</div>
+   <p class="lede">TEC wants the top 40 mm of asphalt milled and repaved on a 235 m, four-span steel girder overpass built in 2015, plus finger joint heat straightening and a list of small repairs. The structure is simple. The traffic is not: 41 Ave carries about 29,600 vehicles a day, two lanes each way stay open by day, and Hwy 2 below can never lose a lane. It suits a TEC bridge or paving prime in the Edmonton area who can run staged nights and weekends.</p>
+  </section>
+
+  <section>
+   <div class="label">Is it a fit for you?</div>
+   <div class="fit">
+    <div class="yes"><h4>Worth a look if you</h4><ul>
+     <li>Hold a COR, TLC or COREL from ACSA or a partner <span class="ref">s.1.5.7 p.13</span></li>
+     <li>Have done TEC deck overlay or joint work and know the TEC specs <span class="ref">s.3.1.3 p.30</span></li>
+     <li>Can field a heat-straightening tech with 3 past Alberta Transportation jobs <span class="ref">s.3.18 p.48</span></li>
+     <li>Have crews free April to mid-August 2027 near Edmonton <span class="ref">s.3.6 p.35, s.2.4 p.26</span></li>
+    </ul></div>
+    <div class="no"><h4>Probably a pass if you</h4><ul>
+     <li>Hold only a SECOR. It is not accepted <span class="ref">s.1.5.7 p.13</span></li>
+     <li>Can't send a verifiable digital bid bond for 10% <span class="ref">s.1.5.6 p.12</span></li>
+     <li>Planned to bid as a joint venture. Not allowed <span class="ref">s.1.5.1 p.10</span></li>
+     <li>Can't work nights and weekend nights in live traffic <span class="ref">s.3.13 p.43</span></li>
+    </ul></div>
+   </div>
+  </section>
+
+  <section>
+   <div class="label">How the owner picks</div>
+   <table>
+    <tr><th>Weight</th><th>Criterion</th><th>What it means for you</th></tr>
+    <tr><td class="w">100%</td><td class="k">Lowest compliant bid <span class="ref">s.1.16 p.18</span></td><td>Price wins, but a missing or scanned bond, an altered form or a bid over one 50 MB email gets you thrown out <span class="ref">s.1.5.2 p.10-11</span>. The low bidder may have to prove experience, equipment and finances <span class="ref">s.1.6.2 p.14</span>.</td></tr>
+   </table>
+  </section>
+
+  <section>
+   <div class="label">What decides this bid</div>
+   <ol class="num">
+    <li><b>You bid your own days.</b> Site occupancy and four lane-closure items (41 Ave WBL, EBL, NW ramp, SE ramp) are fixed at $1,500 per day, and you enter the days. A speed reduction alone counts as a closure day, charged per direction. <span class="ref">p.23, s.3.13.5 p.45-46</span></li>
+    <li><b>Staging is the job.</b> Two 3.1 m lanes each way by day, one each way at night, no Hwy 2 closures, ramps close only on weekend nights for paving, and no traffic on milled deck. <span class="ref">s.3.13.1 p.43-44</span></li>
+    <li><b>The finger joints.</b> Gaps must close to 1 mm at the tips and 2 mm at the heels over 80% of the joint, done in stages under traffic. <span class="ref">s.3.18 p.49</span></li>
+   </ol>
+  </section>
+
+  <section>
+   <div class="label">Questions to send the owner</div>
+   <div class="qs">
+    <div class="due">Send by Thu Jan 14, 4:30 pm to hieu.tran@gov.ab.ca, tender no. in subject</div>
+    <ol class="num">
+     <li><b>The ERA limits work to a 12-hour day and floodlights to 11 pm, but ramp paving is weekend nights only. Which governs?</b> <span class="ref">ERA p.18-19, s.3.13.1 p.43</span></li>
+     <li><b>The drawing set is stamped "Not to be used for Tender or Construction." Is it the governing tender set?</b> <span class="ref">dwg 57894-P, 57895-P</span></li>
+     <li><b>If joint repairs show up once the troughs are off, are they paid from the $50,000 force account?</b> <span class="ref">s.3.30 p.56</span></li>
+    </ol>
+   </div>
+  </section>
+
+  <div class="cta">
+   <div class="pitch">Want a brief like this on every tender you look at? <i>That is what Bid Desk does.</i></div>
+   <div class="contact">devin@getdovetailai.com · 250-319-7070 · getdovetailai.com</div>
+  </div>
+ </div>
+ <footer><span><b>Dovetail AI</b> · Bid Brief · 41 Ave SW over Hwy 2 · AB-2026-07987</span><span>Page 1 of 2</span></footer>
+</div>
+
+<div class="page">
+ <div class="inner">
+  <div class="band slim">
+   <svg class="mark" preserveAspectRatio="none" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg"><path d="M 110 0 L 110 90 L 145 72 L 145 148 L 110 130 L 110 220" stroke="#C8A661" stroke-width="1.4" fill="none" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+   <div class="txt"><div class="kicker">The reference</div><h1>41 Ave SW over Hwy 2 · AB-2026-07987</h1></div>
+  </div>
+
+  <section>
+   <div class="label">The job in five lines</div>
+   <ol class="num">
+    <li>Remove 40 mm of ACP on the deck, roof and approach slabs (7,206 m²) and mill 960 m² of approach road 15 m past each slab <span class="ref">s.3.15-3.16 p.47, p.23</span></li>
+    <li>Repave with 774 t of H2 (PG 58-28) ACP to standard drawings S-1838 to S-1840-20 <span class="ref">s.3.17 p.47-48, p.23</span></li>
+    <li>Heat-straighten finger plate joints at both abutments; pull and refit drain troughs and sheets <span class="ref">s.3.18 p.48-49</span></li>
+    <li>Staged traffic: 4 message boards, 9 info signs, temporary island cuts at the NW and SE ramps <span class="ref">s.3.13 p.44-45, s.3.19 p.49-50</span></li>
+    <li>Riprap splash pads at 6 pier downspouts, ditch swale, erosion fills, railing, CAT-350 nose, cleaning and sealing <span class="ref">s.3.20-3.27 p.50-55</span></li>
+   </ol>
+  </section>
+
+  <div class="cols">
+   <section>
+    <div class="label">Key dates</div>
+    <table>
+     <tr><td class="k">Posted</td><td>Dec 7, 2026 <span class="ref">APC</span></td></tr>
+     <tr><td class="k">Questions</td><td>Thu Jan 14, 4:30 pm <span class="check">VERIFY</span> <span class="ref">s.1.12 p.15</span></td></tr>
+     <tr><td class="k">Close</td><td>Tue Jan 19, 2027, 2:01 pm <span class="ref">p.1</span></td></tr>
+     <tr><td class="k">Bid held open</td><td>35 days after close <span class="ref">s.1.15.2 p.16-17</span></td></tr>
+     <tr><td class="k">Sign / security</td><td>7 days / 14 days after contract <span class="ref">s.2.3.2 p.25</span></td></tr>
+     <tr><td class="k">Mobilize</td><td>Not before Apr 1, 2027 <span class="ref">s.3.6 p.35</span></td></tr>
+     <tr><td class="k">Complete</td><td>Aug 15, 2027 <span class="ref">s.2.4 p.26</span></td></tr>
+    </table>
+   </section>
+   <section>
+    <div class="label">How to submit</div>
+    <ul class="dash">
+     <li>One email to trans.tender@gov.ab.ca, 50 MB max <span class="ref">p.1, s.1.5.2 p.10</span></li>
+     <li>Subject: tender number and bidder name <span class="ref">s.1.5.2 p.10</span></li>
+     <li>Signed, unprotected PDF of all Section 2 forms; .zip only if compressed <span class="ref">p.10-11</span></li>
+     <li>Unit price changes by Tender Amendment Form before close <span class="ref">s.1.15.3 p.17, p.28-29</span></li>
+    </ul>
+   </section>
+  </div>
+
+  <div class="cols">
+   <section>
+    <div class="label">Bonding and insurance</div>
+    <ul class="dash">
+     <li>Bid bond 10%, original digital, own PDF; scans rejected <span class="ref">s.1.5.6 p.12</span></li>
+     <li>Performance security and insurance per General Specs 1.2.3 and 1.2.4 <span class="check">NOT IN PACKAGE</span> <span class="ref">s.2.3.2 p.25</span></li>
+     <li>Holdback 5%, released after 90 days <span class="ref">s.4.3 p.90, s.4.5 p.93</span></li>
+     <li>Warranty 2 years <span class="ref">s.4.8 p.96</span></li>
+    </ul>
+   </section>
+   <section>
+    <div class="label">Mandatory forms and proofs</div>
+    <ul class="dash">
+     <li>Tender form, unit price schedule (21 items), tender agreement, signing page <span class="ref">s.2 p.22-27</span></li>
+     <li>COR, TLC or COREL before award <span class="ref">s.1.5.7 p.13</span></li>
+     <li>Alberta Corporate Registry before award <span class="ref">s.1.24 p.20</span></li>
+     <li>After award: labour and equipment rate sheets within 4 weeks <span class="ref">s.3.30 p.56-57</span></li>
+    </ul>
+   </section>
+  </div>
+
+  <section>
+   <div class="label">Site conditions and what is unusual</div>
+   <ol class="num">
+    <li><b>City permit on top of TEC.</b> You need a City of Edmonton OSCAM permit for signs on City road. Build its lead time into your schedule. <span class="ref">s.3.13.1 p.43</span></li>
+    <li><b>Lost days for surveys.</b> No equipment on the deck for one day after each closure goes up, so profiles can be surveyed. More surveys follow after milling and paving. <span class="ref">s.3.14 p.46</span></li>
+    <li><b>Pier 2 sits between the Hwy 2 lanes.</b> You reach it only by pulling onto the shoulder. No crossing the collector lanes. <span class="ref">s.3.13.1 p.44</span></li>
+    <li><b>Tariff relief clause.</b> It covers joints, rebar and line paint, but only with strict notice and paperwork. <span class="ref">s.3.7 p.35-38</span></li>
+    <li><b>Nesting and clubroot.</b> Nest sweeps run Apr 14 to Aug 28, and clubroot controls go in the ECO Plan. No watercourse permits are needed. <span class="ref">s.3.11 p.41, ERA p.6-9</span></li>
+   </ol>
+  </section>
+
+  <section>
+   <div class="label">Sources</div>
+   <ul class="dash">
+    <li>AB-2026-07987-TND0024680.pdf, 158 pages (Dec 6, 2026); Dwgs, 5 sheets (Sep 28, 2026); ERA, Basin Environmental Rev 1, 28 pages (Jun 16, 2026); Reference Drawings, 2013 originals, info only <span class="ref">s.6.3 p.154</span>. No addenda in the package <span class="check">VERIFY</span> on APC.</li>
+   </ul>
+   <p class="note">Read by Dovetail AI and checked by a person on Dec 10, 2026. Page references are to the PDF page of the tender unless marked. <span class="check">NOT IN PACKAGE</span> means the package refers to it but doesn't include it. <span class="check">VERIFY</span> means we worked it out or could not confirm it. Always read addenda on the portal before you submit. This brief has no cost estimate and is not a bid; your own numbers decide the price.</p>
+  </section>
+
+  <div class="cta">
+   <div class="pitch">Dovetail <i>ai</i> reads the package so you can decide in ten minutes.</div>
+   <div class="contact">devin@getdovetailai.com · 250-319-7070 · getdovetailai.com</div>
+  </div>
+ </div>
+ <footer><span><b>Dovetail AI</b> · Bid Brief · 41 Ave SW over Hwy 2 · AB-2026-07987</span><span>Page 2 of 2</span></footer>
+</div>
+</body>
+</html>
