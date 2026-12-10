@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bid Brief · Jarvis Creek Bridge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Dovetail AI brand tokens (from the Bid Desk flyer). Do not change these per brief. */
+:root{
+  --ink:#1A1814; --paper:#F4EFE6; --gold:#C8A661; --gold-dk:#9C7C3C; --tan:#E6D6B0;
+  --body:#3A352D; --muted:#6E675B; --muted2:#ADA491; --rule:rgba(26,24,20,.2);
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Onest","Helvetica Neue",Arial,sans-serif;
+}
+@page{size:Letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#d9d3c7}
+body{font-family:var(--sans);color:var(--body);font-size:10.2px;line-height:1.42;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:816px;height:1056px;background:var(--paper);margin:0 auto 24px;position:relative;overflow:hidden;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto;margin-bottom:0}
+@media print{html,body{background:var(--paper)}.page{margin:0}}
+.inner{position:absolute;inset:0 0 44px 0;padding:0 48px;display:flex;flex-direction:column}
+
+/* Header band */
+.band{background:var(--ink);color:var(--paper);margin:0 -48px;padding:22px 48px 20px;display:flex;gap:18px;align-items:stretch;position:relative}
+.band svg.mark{position:absolute;right:34px;top:0;height:100%;width:90px;opacity:.9}
+.band .txt{flex:1;padding-right:120px}
+.wordmark{font-family:var(--serif);font-size:17px;letter-spacing:.01em;color:var(--paper)}
+.wordmark i{color:var(--gold);font-style:italic}
+.kicker{font-size:9.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-top:10px}
+h1{font-family:var(--serif);font-weight:400;font-size:27px;line-height:1.12;color:var(--paper);margin-top:4px}
+.sub{color:var(--muted2);font-size:10.5px;margin-top:6px}
+.band.slim{padding:14px 48px 12px}
+.band.slim h1{font-size:18px;margin-top:2px}
+.band.slim svg.mark{width:56px}
+
+/* Facts strip */
+.facts{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid var(--rule);margin:0 -48px;padding:0 48px;background:var(--tan)}
+.facts div{padding:9px 10px 8px 0;border-right:1px solid var(--rule);margin-right:10px}
+.facts div:last-child{border-right:0;margin-right:0}
+.facts b{display:block;font-size:8.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dk)}
+.facts span{display:block;font-family:var(--serif);font-size:13.5px;color:var(--ink);line-height:1.2;margin-top:2px}
+.facts em{font-style:normal;font-size:9px;color:var(--muted)}
+
+/* Sections */
+section{margin-top:13px}
+.label{font-size:9.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dk);display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.label:after{content:"";flex:1;height:1px;background:var(--rule)}
+.lede{font-family:var(--serif);font-size:14px;line-height:1.35;color:var(--ink)}
+p+p{margin-top:4px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+ol.num{list-style:none;counter-reset:n}
+ol.num li{counter-increment:n;position:relative;padding-left:20px;margin-top:4px}
+ol.num li:before{content:counter(n);position:absolute;left:0;top:0;font-family:var(--serif);font-size:13px;line-height:1.1;color:var(--gold-dk)}
+ol.num li b{color:var(--ink)}
+ul.dash{list-style:none}
+ul.dash li{position:relative;padding-left:12px;margin-top:2px}
+ul.dash li:before{content:"";position:absolute;left:0;top:6px;width:6px;height:1px;background:var(--gold-dk)}
+.ref{color:var(--muted);font-size:8.8px;white-space:nowrap}
+.check{display:inline-block;font-size:8px;font-weight:700;letter-spacing:.1em;color:var(--paper);background:var(--gold-dk);padding:0 4px;border-radius:2px;vertical-align:1px}
+
+/* Tables */
+table{width:100%;border-collapse:collapse}
+th{font-size:8.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:left;padding:3px 6px 3px 0;border-bottom:1px solid var(--ink)}
+td{padding:4px 6px 4px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td.w{font-family:var(--serif);font-size:13px;color:var(--ink);white-space:nowrap;width:44px}
+td.k{color:var(--ink);font-weight:600;width:34%}
+
+/* Fit self-check (outreach mode) */
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--rule);background:#fff8}
+.fit>div{padding:9px 12px}
+.fit>div+div{border-left:1px solid var(--rule)}
+.fit h4{font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:3px}
+.fit .yes h4{color:#4E6B3A}.fit .no h4{color:#8A3B2E}
+.fit li{list-style:none;position:relative;padding-left:15px;margin-top:2px}
+.fit .yes li:before{content:"\2713";position:absolute;left:0;color:#4E6B3A;font-weight:700}
+.fit .no li:before{content:"\2715";position:absolute;left:0;color:#8A3B2E;font-weight:700}
+
+/* The call (client mode only) */
+.call{display:flex;gap:16px;align-items:center;border:1px solid var(--ink);padding:10px 14px;background:#fff8}
+.call .verdict{font-family:var(--serif);font-size:22px;color:var(--ink);white-space:nowrap}
+.call .score{font-family:var(--serif);font-size:30px;color:var(--gold-dk);white-space:nowrap}
+.call .score small{font-size:13px;color:var(--muted)}
+
+/* Questions box */
+.qs{background:var(--ink);color:var(--paper);padding:10px 14px 11px;margin-top:5px}
+.qs .due{font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:2px}
+.qs ol.num li:before{color:var(--gold)}
+.qs ol.num li b{color:var(--paper)}
+.qs .ref{color:var(--muted2)}
+
+/* CTA + footer */
+.cta{margin-top:auto;border-top:1px solid var(--ink);padding-top:8px;display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.cta .pitch{font-family:var(--serif);font-size:13px;color:var(--ink)}
+.cta .pitch i{color:var(--gold-dk)}
+.cta .contact{font-size:9.5px;color:var(--muted);text-align:right;white-space:nowrap}
+.note{font-size:8.6px;color:var(--muted);margin-top:5px;line-height:1.35}
+footer{position:absolute;left:48px;right:48px;bottom:16px;display:flex;justify-content:space-between;font-size:8.5px;color:var(--muted);letter-spacing:.04em;border-top:1px solid var(--rule);padding-top:6px}
+footer b{color:var(--gold-dk);font-weight:600}
+</style>
+</head>
+<body>
+<div class="page">
+ <div class="inner">
+  <div class="band">
+   <svg class="mark" preserveAspectRatio="none" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg"><path d="M 110 0 L 110 90 L 145 72 L 145 148 L 110 130 L 110 220" stroke="#C8A661" stroke-width="1.4" fill="none" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+   <div class="txt">
+    <div class="wordmark">Dovetail <i>ai</i></div>
+    <div class="kicker">Bid Brief · Tender</div>
+    <h1>Jarvis Creek Bridge Replacement (BF 79321)</h1>
+    <div class="sub">Alberta Transportation and Economic Corridors (consultant ISL) · near Hinton, AB · APC AB-2026-07902 · Read Dec 10, 2026</div>
+   </div>
+  </div>
+
+  <div class="facts">
+   <div><b>Closes</b><span>Thu Jan 14, 2027</span><em>2:01 pm, by email</em></div>
+   <div><b>Questions by</b><span>Mon Jan 11</span><em>4:30 pm, hieu.tran@gov.ab.ca</em></div>
+   <div><b>Site visit</b><span>None listed</span><em>No pre-tender meeting</em></div>
+   <div><b>Owner's estimate</b><span>Not published</span><em>Lowest compliant bid</em></div>
+   <div><b>Build window</b><span>Aug 11 to Oct 15, 2027</span><em>About 9 weeks on site</em></div>
+  </div>
+
+  <section>
+   <div class="label">In one paragraph</div>
+   <p class="lede">TEC is replacing a 1952 bridge on a dead-end road in William A. Switzer Provincial Park with a 7.69 m single span of precast SL girders on driven steel piles. The scope is small and the lowest compliant bid wins, but you get about 9 weeks on site and only about 7 of them for in-water work. It suits a bridge crew that drives H-piles through cobbles and is free in August and September 2027. <span class="ref">dwg 56676-P, s.3.8 p.40, s.2.4 p.23</span></p>
+  </section>
+
+  <section>
+   <div class="label">Is it a fit for you?</div>
+   <div class="fit">
+    <div class="yes"><h4>Worth a look if you</h4><ul>
+     <li>Drive H-piles with a 60 kJ+ hammer and auger pre-drill <span class="ref">s.3.27-3.28 p.46-47</span></li>
+     <li>Erect small precast girders and steel-cap abutments <span class="ref">s.3.5 p.31</span></li>
+     <li>Hold a full COR and can get a 10% digital bid bond <span class="ref">s.1.5.6-1.5.7 p.9-10</span></li>
+     <li>Have a crew free Aug 11 to Oct 15, 2027 <span class="ref">s.3.8 p.40, p.23</span></li>
+    </ul></div>
+    <div class="no"><h4>Probably a pass if you</h4><ul>
+     <li>Hold SECOR only. Not accepted <span class="ref">s.1.5.7 p.10</span></li>
+     <li>Planned to bid as a joint venture. Not allowed <span class="ref">s.1.5.1 p.7</span></li>
+     <li>Have no in-stream isolation or turbidity work behind you <span class="ref">s.3.15 p.41</span></li>
+     <li>Are booked through August and September 2027</li>
+    </ul></div>
+   </div>
+  </section>
+
+  <section>
+   <div class="label">How the owner picks</div>
+   <table>
+    <tr><th>Weight</th><th>Criterion</th><th>What it means for you</th></tr>
+    <tr><td class="w">100</td><td class="k">Lowest compliant bid <span class="ref">s.1.16 p.15</span></td><td>Price wins, so compliance traps cost the most. The digital bid bond goes as its own PDF; scans are rejected <span class="ref">p.9</span>. Your site occupancy days are priced at a fixed $1,500/day and count in the total <span class="ref">item 2 p.20</span>. The low bidder may have to prove experience, equipment and finances <span class="ref">s.1.6.2 p.11</span>.</td></tr>
+   </table>
+  </section>
+
+  <section>
+   <div class="label">What decides this bid</div>
+   <ol class="num">
+    <li><b>A 7-week in-water window.</b> No mobilization before Aug 11, 2027, and DFO allows no in-water work from Oct 1. The special provisions say Oct 15, so the two conflict <span class="check">VERIFY</span>. Completion is Oct 15 either way. <span class="ref">p.40, DFO letter p.132, s.3.12.1 p.36, p.23</span></li>
+    <li><b>Piles may refuse high.</b> At a bridge 1.6 km away, piles stopped about 5 m above design tip, and boulders here could move tips "several meters". Pre-drill is paid per pile at a fixed 3.5 m, not per metre as the geotech advised. <span class="ref">geotech s.5.1 p.7-8, s.3.27 p.46</span></li>
+    <li><b>One road in, inside a park.</b> Dead end, no detour, campground access. Closure only after Aug 11 with 14 days' notice to Parks. <span class="ref">s.3.18.1 p.43</span></li>
+   </ol>
+  </section>
+
+  <section>
+   <div class="label">Questions to send the owner</div>
+   <div class="qs">
+    <div class="due">Send by Mon Jan 11, 4:30 pm to hieu.tran@gov.ab.ca (tender number in the subject)</div>
+    <ol class="num">
+     <li><b>DFO says no in-water work from Oct 1; s.3.12.1 says Oct 15. Which date governs?</b> <span class="ref">p.132, p.36</span></li>
+     <li><b>Nests must be removed before Apr 15, but site work starts Aug 11. Is early access allowed for nest removal?</b> <span class="ref">s.3.12.7.3 p.38, s.3.8 p.40</span></li>
+     <li><b>If piles refuse above design tip, how are extra pre-drilling and pile length paid?</b> <span class="ref">s.3.27 p.46</span></li>
+    </ol>
+   </div>
+  </section>
+
+  <div class="cta">
+   <div class="pitch">Want a brief like this on every tender you look at? <i>That is what Bid Desk does.</i></div>
+   <div class="contact">devin@getdovetailai.com · 250-319-7070 · getdovetailai.com</div>
+  </div>
+ </div>
+ <footer><span><b>Dovetail AI</b> · Bid Brief · Jarvis Creek Bridge</span><span>Page 1 of 2</span></footer>
+</div>
+
+<div class="page">
+ <div class="inner">
+  <div class="band slim">
+   <svg class="mark" preserveAspectRatio="none" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg"><path d="M 110 0 L 110 90 L 145 72 L 145 148 L 110 130 L 110 220" stroke="#C8A661" stroke-width="1.4" fill="none" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+   <div class="txt"><div class="kicker">The reference</div><h1>Jarvis Creek Bridge</h1></div>
+  </div>
+
+  <section>
+   <div class="label">The job in five lines</div>
+   <ol class="num">
+    <li>Traffic accommodation, then demolish and dispose of the existing 6.1 m bridge; cut old piles 1 m below streambed. <span class="ref">s.3.5 p.31, dwg 56676-P</span></li>
+    <li>28 HP 310x125 piles (200 m plain, 156 m galvanized), 356 m driven, pre-drilled 3.5 m, 4 PDA tests. <span class="ref">items 11-17 p.20-21, s.3.27 p.46</span></li>
+    <li>Steel caps and SPCS backwall abutments, 5 mm wall per Addendum 1. <span class="ref">s.3.33 p.48, Add. 1</span></li>
+    <li>Eight 8 m SL-510 precast girders, thrie beam bridgerail, guardrail with 4 wing ends. <span class="ref">s.3.31 p.47, s.3.34 p.48, dwg 56676-P</span></li>
+    <li>125 m3 Class 1 riprap, 275 m3 structural and 80 m3 channel excavation, backfill, roadway work. <span class="ref">p.21, s.3.23-3.26 p.45-46, s.3.35 p.49</span></li>
+   </ol>
+  </section>
+
+  <div class="cols">
+   <section>
+    <div class="label">Key dates</div>
+    <table>
+     <tr><td class="k">Addendum 1, Q&amp;A 1</td><td>Dec 7, 2026 <span class="ref">Add. 1, Q&amp;A 1</span></td></tr>
+     <tr><td class="k">Questions close</td><td>Jan 11, 4:30 pm <span class="check">VERIFY</span> <span class="ref">s.1.12 p.12</span></td></tr>
+     <tr><td class="k">Tender closes</td><td>Jan 14, 2:01 pm <span class="ref">p.1</span></td></tr>
+     <tr><td class="k">Bid held open</td><td>35 days <span class="ref">s.1.15.2 p.14</span></td></tr>
+     <tr><td class="k">Sign / bonds and insurance</td><td>7 / 14 days after award <span class="ref">s.2.3.2 p.22</span></td></tr>
+     <tr><td class="k">Mobilize</td><td>Aug 11, 2027 or later <span class="ref">s.3.8 p.40</span></td></tr>
+     <tr><td class="k">In-water work ends</td><td>Sep 30, 2027 <span class="ref">p.132</span></td></tr>
+     <tr><td class="k">Completion</td><td>Oct 15, 2027 <span class="ref">s.2.4 p.23</span></td></tr>
+    </table>
+   </section>
+   <section>
+    <div class="label">How to submit</div>
+    <ul class="dash">
+     <li>One email to trans.tender@gov.ab.ca, 50 MB max <span class="ref">p.1, s.1.5.2 p.7</span></li>
+     <li>Subject: tender number and bidder name <span class="ref">p.8</span></li>
+     <li>All Section 2 forms, signed, unprotected PDF; zip only <span class="ref">p.8</span></li>
+     <li>Change prices with the Tender Amendment Form before close <span class="ref">s.1.15.3 p.14, p.25-26</span></li>
+     <li>Joint ventures not allowed; one bid per firm <span class="ref">p.7, p.11</span></li>
+    </ul>
+   </section>
+  </div>
+
+  <div class="cols">
+   <section>
+    <div class="label">Bonding and insurance</div>
+    <ul class="dash">
+     <li>Bid bond 10%, digital and verifiable, as its own PDF <span class="ref">s.1.5.6 p.9</span></li>
+     <li>Performance and L&amp;M bonds, insurance limits: General Specs 1.2.3, 1.2.4 <span class="check">VERIFY</span> <span class="ref">p.22</span></li>
+     <li>$250,000 forest fire-fighting endorsement, Minister of Forestry and Parks as insured <span class="ref">s.3.13.5 p.40</span></li>
+     <li>Holdback 5% <span class="ref">s.4.4 p.54</span></li>
+    </ul>
+   </section>
+   <section>
+    <div class="label">Mandatory forms and proofs</div>
+    <ul class="dash">
+     <li>Tender for Construction, Unit Price Schedule (24 items), Tender Agreement, Contract, Signing page <span class="ref">p.19-24</span></li>
+     <li>COR, TLC or COREL before award <span class="ref">s.1.5.7 p.10</span></li>
+     <li>Alberta Corporate Registry before award <span class="ref">s.1.24 p.17</span></li>
+     <li>Late-completion terms: General Spec 1.2.40, not in package <span class="check">VERIFY</span> <span class="ref">s.3.1.3.2 p.27</span></li>
+    </ul>
+   </section>
+  </div>
+
+  <section>
+   <div class="label">Site conditions and what is unusual</div>
+   <ol class="num">
+    <li><b>Fish creek.</b> Bull trout and Athabasca rainbow trout may be present. Work in isolation, relocate fish, and run TSS testing, paid by the day (20 days in the schedule). <span class="ref">ERA p.10, s.3.15 p.41, p.20</span></li>
+    <li><b>Swallows on the bridge.</b> Old cliff swallow nests; nesting runs Apr 15 to Aug 31. Remove abandoned nests, clear new partial nests daily, and never touch an active one. <span class="ref">s.3.12.7.3 p.38-39</span></li>
+    <li><b>Park rules.</b> Parks authorization TFA 263199 expires Oct 30, 2027. No campsites, no burning, animal-proof garbage, whirling disease decontamination (yellow zone). <span class="ref">p.135, s.3.13 p.39-40, ERA p.10</span></li>
+    <li><b>Info-only ground data.</b> The geotech is not a contract document, and the Drive copy of the drawings is stamped "Not to be used for Tender or Construction". <span class="check">VERIFY</span> <span class="ref">s.3.2.5 p.30, dwgs</span></li>
+    <li><b>Quantity mismatch.</b> Non-granular backfill is 190 m3 in s.3.25 but 180 m3 on the info sheet. <span class="check">VERIFY</span> <span class="ref">p.46, dwg 56677-P</span></li>
+   </ol>
+  </section>
+
+  <section>
+   <div class="label">Sources</div>
+   <ul class="dash">
+    <li>TND0013032.pdf, 140 pages (all read); drawings, 12 sheets; ERA (ISL, June 2026), 21 pages; geotechnical report (June 19, 2024), 20 pages; Addendum 1 and Q&amp;A 1, Dec 7, 2026.</li>
+   </ul>
+   <p class="note">Read by Dovetail AI and checked by a person on Dec 10, 2026. Page references are to the PDF page of the tender unless another document is named; geotech refs are to its printed page. Items marked <span class="check">VERIFY</span> could not be confirmed from the package. Always read addenda on the portal before you submit. This brief has no cost estimate and is not a bid; your own numbers decide the price.</p>
+  </section>
+
+  <div class="cta">
+   <div class="pitch">Dovetail <i>ai</i> reads the package so you can decide in ten minutes.</div>
+   <div class="contact">devin@getdovetailai.com · 250-319-7070 · getdovetailai.com</div>
+  </div>
+ </div>
+ <footer><span><b>Dovetail AI</b> · Bid Brief · Jarvis Creek Bridge</span><span>Page 2 of 2</span></footer>
+</div>
+</body>
+</html>
