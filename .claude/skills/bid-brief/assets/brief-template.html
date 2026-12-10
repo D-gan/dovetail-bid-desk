@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bid Brief · {{TENDER_SHORT}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Dovetail AI brand tokens (from the Bid Desk flyer). Do not change these per brief. */
+:root{
+  --ink:#1A1814; --paper:#F4EFE6; --gold:#C8A661; --gold-dk:#9C7C3C; --tan:#E6D6B0;
+  --body:#3A352D; --muted:#6E675B; --muted2:#ADA491; --rule:rgba(26,24,20,.2);
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Onest","Helvetica Neue",Arial,sans-serif;
+}
+@page{size:Letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#d9d3c7}
+body{font-family:var(--sans);color:var(--body);font-size:10.2px;line-height:1.42;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:816px;height:1056px;background:var(--paper);margin:0 auto 24px;position:relative;overflow:hidden;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto;margin-bottom:0}
+@media print{html,body{background:var(--paper)}.page{margin:0}}
+.inner{position:absolute;inset:0 0 44px 0;padding:0 48px;display:flex;flex-direction:column}
+
+/* Header band */
+.band{background:var(--ink);color:var(--paper);margin:0 -48px;padding:22px 48px 20px;display:flex;gap:18px;align-items:stretch;position:relative}
+.band svg.mark{position:absolute;right:34px;top:0;height:100%;width:90px;opacity:.9}
+.band .txt{flex:1;padding-right:120px}
+.wordmark{font-family:var(--serif);font-size:17px;letter-spacing:.01em;color:var(--paper)}
+.wordmark i{color:var(--gold);font-style:italic}
+.kicker{font-size:9.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-top:10px}
+h1{font-family:var(--serif);font-weight:400;font-size:27px;line-height:1.12;color:var(--paper);margin-top:4px}
+.sub{color:var(--muted2);font-size:10.5px;margin-top:6px}
+.band.slim{padding:14px 48px 12px}
+.band.slim h1{font-size:18px;margin-top:2px}
+.band.slim svg.mark{width:56px}
+
+/* Facts strip */
+.facts{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid var(--rule);margin:0 -48px;padding:0 48px;background:var(--tan)}
+.facts div{padding:9px 10px 8px 0;border-right:1px solid var(--rule);margin-right:10px}
+.facts div:last-child{border-right:0;margin-right:0}
+.facts b{display:block;font-size:8.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dk)}
+.facts span{display:block;font-family:var(--serif);font-size:13.5px;color:var(--ink);line-height:1.2;margin-top:2px}
+.facts em{font-style:normal;font-size:9px;color:var(--muted)}
+
+/* Sections */
+section{margin-top:13px}
+.label{font-size:9.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dk);display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.label:after{content:"";flex:1;height:1px;background:var(--rule)}
+.lede{font-family:var(--serif);font-size:14px;line-height:1.35;color:var(--ink)}
+p+p{margin-top:4px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+ol.num{list-style:none;counter-reset:n}
+ol.num li{counter-increment:n;position:relative;padding-left:20px;margin-top:4px}
+ol.num li:before{content:counter(n);position:absolute;left:0;top:0;font-family:var(--serif);font-size:13px;line-height:1.1;color:var(--gold-dk)}
+ol.num li b{color:var(--ink)}
+ul.dash{list-style:none}
+ul.dash li{position:relative;padding-left:12px;margin-top:2px}
+ul.dash li:before{content:"";position:absolute;left:0;top:6px;width:6px;height:1px;background:var(--gold-dk)}
+.ref{color:var(--muted);font-size:8.8px;white-space:nowrap}
+.check{display:inline-block;font-size:8px;font-weight:700;letter-spacing:.1em;color:var(--paper);background:var(--gold-dk);padding:0 4px;border-radius:2px;vertical-align:1px}
+
+/* Tables */
+table{width:100%;border-collapse:collapse}
+th{font-size:8.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:left;padding:3px 6px 3px 0;border-bottom:1px solid var(--ink)}
+td{padding:4px 6px 4px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td.w{font-family:var(--serif);font-size:13px;color:var(--ink);white-space:nowrap;width:44px}
+td.k{color:var(--ink);font-weight:600;width:34%}
+
+/* Fit self-check (outreach mode) */
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--rule);background:#fff8}
+.fit>div{padding:9px 12px}
+.fit>div+div{border-left:1px solid var(--rule)}
+.fit h4{font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:3px}
+.fit .yes h4{color:#4E6B3A}.fit .no h4{color:#8A3B2E}
+.fit li{list-style:none;position:relative;padding-left:15px;margin-top:2px}
+.fit .yes li:before{content:"\2713";position:absolute;left:0;color:#4E6B3A;font-weight:700}
+.fit .no li:before{content:"\2715";position:absolute;left:0;color:#8A3B2E;font-weight:700}
+
+/* The call (client mode only) */
+.call{display:flex;gap:16px;align-items:center;border:1px solid var(--ink);padding:10px 14px;background:#fff8}
+.call .verdict{font-family:var(--serif);font-size:22px;color:var(--ink);white-space:nowrap}
+.call .score{font-family:var(--serif);font-size:30px;color:var(--gold-dk);white-space:nowrap}
+.call .score small{font-size:13px;color:var(--muted)}
+
+/* Questions box */
+.qs{background:var(--ink);color:var(--paper);padding:10px 14px 11px;margin-top:5px}
+.qs .due{font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:2px}
+.qs ol.num li:before{color:var(--gold)}
+.qs ol.num li b{color:var(--paper)}
+.qs .ref{color:var(--muted2)}
+
+/* CTA + footer */
+.cta{margin-top:auto;border-top:1px solid var(--ink);padding-top:8px;display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.cta .pitch{font-family:var(--serif);font-size:13px;color:var(--ink)}
+.cta .pitch i{color:var(--gold-dk)}
+.cta .contact{font-size:9.5px;color:var(--muted);text-align:right;white-space:nowrap}
+.note{font-size:8.6px;color:var(--muted);margin-top:5px;line-height:1.35}
+footer{position:absolute;left:48px;right:48px;bottom:16px;display:flex;justify-content:space-between;font-size:8.5px;color:var(--muted);letter-spacing:.04em;border-top:1px solid var(--rule);padding-top:6px}
+footer b{color:var(--gold-dk);font-weight:600}
+</style>
+</head>
+<body>
+<!--
+  HOW TO USE THIS TEMPLATE
+  Copy this file next to the output, replace every {{...}} and every example block, and delete
+  whichever mode block you are not using (OUTREACH vs CLIENT). Keep the CSS untouched.
+  The {{...}} tokens and example rows are placeholders, not content. Never ship one.
+  Every fact gets a <span class="ref">s.4.2 p.6</span>. Unconfirmed items get <span class="check">CHECK</span>.
+-->
+
+<!-- ============================ PAGE 1: THE DECISION ============================ -->
+<div class="page">
+ <div class="inner">
+  <div class="band">
+   <svg class="mark" preserveAspectRatio="none" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg"><path d="M 110 0 L 110 90 L 145 72 L 145 148 L 110 130 L 110 220" stroke="#C8A661" stroke-width="1.4" fill="none" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+   <div class="txt">
+    <div class="wordmark">Dovetail <i>ai</i></div>
+    <div class="kicker">Bid Brief · {{TENDER_TYPE e.g. Prequalification / Tender / RFP}}</div>
+    <h1>{{TENDER_TITLE}}</h1>
+    <div class="sub">{{OWNER}} · {{LOCATION}} · {{PORTAL}} {{TENDER_ID}} · Read {{DATE_READ}}</div>
+   </div>
+  </div>
+
+  <div class="facts">
+   <div><b>Closes</b><span>{{CLOSE_DATE}}</span><em>{{CLOSE_TIME_AND_METHOD}}</em></div>
+   <div><b>Questions by</b><span>{{QUESTION_DEADLINE}}</span><em>{{QUESTION_CONTACT}}</em></div>
+   <div><b>Site visit</b><span>{{SITE_VISIT or None}}</span><em>{{MANDATORY_OR_NOT}}</em></div>
+   <div><b>Owner's estimate</b><span>{{ESTIMATE or Not published}}</span><em>{{SOURCE}}</em></div>
+   <div><b>Build window</b><span>{{START_TO_FINISH}}</span><em>{{NOTE}}</em></div>
+  </div>
+
+  <section>
+   <div class="label">In one paragraph</div>
+   <p class="lede">{{TWO OR THREE SENTENCES: what the job is, what makes it different from the last ten like it, and who it suits.}}</p>
+  </section>
+
+  <!-- ===== OUTREACH MODE: fit self-check. No score, no BID call. ===== -->
+  <section>
+   <div class="label">Is it a fit for you?</div>
+   <div class="fit">
+    <div class="yes"><h4>Worth a look if you</h4><ul>
+     <li>{{Concrete, checkable trait drawn from the package, with ref}}</li>
+    </ul></div>
+    <div class="no"><h4>Probably a pass if you</h4><ul>
+     <li>{{Hard gate the reader can check in ten seconds, with ref}}</li>
+    </ul></div>
+   </div>
+  </section>
+  <!-- ===== END OUTREACH MODE ===== -->
+
+  <!-- ===== CLIENT MODE: the call, scored on the client's own rubric. Delete in outreach mode. =====
+  <section>
+   <div class="label">The call</div>
+   <div class="call"><div class="verdict">{{BID / BID WITH CONDITIONS / NO BID}}</div><div class="score">{{NN}}<small>/100</small></div><p>{{Two sentences on why.}}</p></div>
+  </section>
+  ===== END CLIENT MODE ===== -->
+
+  <section>
+   <div class="label">How the owner picks</div>
+   <table>
+    <tr><th>Weight</th><th>Criterion</th><th>What it means for you</th></tr>
+    <tr><td class="w">{{NN}}</td><td class="k">{{Criterion}} <span class="ref">{{ref}}</span></td><td>{{plain meaning}}</td></tr>
+   </table>
+  </section>
+
+  <section>
+   <div class="label">What decides this bid</div>
+   <ol class="num">
+    <li><b>{{Issue in a few words.}}</b> {{One or two sentences, with ref.}}</li>
+   </ol>
+  </section>
+
+  <section>
+   <div class="label">Questions to send the owner</div>
+   <div class="qs">
+    <div class="due">Send by {{QUESTION_DEADLINE}} to {{QUESTION_CONTACT}}</div>
+    <ol class="num">
+     <li><b>{{The question, as you would send it.}}</b> <span class="ref">{{ref}}</span></li>
+    </ol>
+   </div>
+  </section>
+
+  <div class="cta">
+   <div class="pitch">Want a brief like this on every tender you look at? <i>That is what Bid Desk does.</i></div>
+   <div class="contact">devin@getdovetailai.com · 250-319-7070 · getdovetailai.com</div>
+  </div>
+ </div>
+ <footer><span><b>Dovetail AI</b> · Bid Brief · {{TENDER_SHORT}}</span><span>Page 1 of 2</span></footer>
+</div>
+
+<!-- ============================ PAGE 2: THE REFERENCE ============================ -->
+<div class="page">
+ <div class="inner">
+  <div class="band slim">
+   <svg class="mark" preserveAspectRatio="none" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg"><path d="M 110 0 L 110 90 L 145 72 L 145 148 L 110 130 L 110 220" stroke="#C8A661" stroke-width="1.4" fill="none" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+   <div class="txt"><div class="kicker">The reference</div><h1>{{TENDER_SHORT}}</h1></div>
+  </div>
+
+  <section>
+   <div class="label">The job in five lines</div>
+   <ol class="num"><li>{{Scope line, with ref}}</li></ol>
+  </section>
+
+  <div class="cols">
+   <section>
+    <div class="label">Key dates</div>
+    <table><tr><td class="k">{{Milestone}}</td><td>{{Date}} <span class="ref">{{ref}}</span></td></tr></table>
+   </section>
+   <section>
+    <div class="label">How to submit</div>
+    <ul class="dash"><li>{{Method, address, subject line, copies}} <span class="ref">{{ref}}</span></li></ul>
+   </section>
+  </div>
+
+  <div class="cols">
+   <section>
+    <div class="label">Bonding and insurance</div>
+    <ul class="dash"><li>{{Requirement}} <span class="ref">{{ref}}</span></li></ul>
+   </section>
+   <section>
+    <div class="label">Mandatory forms and proofs</div>
+    <ul class="dash"><li>{{Form or proof}} <span class="ref">{{ref}}</span></li></ul>
+   </section>
+  </div>
+
+  <section>
+   <div class="label">Site conditions and what is unusual</div>
+   <ol class="num"><li><b>{{Item.}}</b> {{Why it matters, with ref.}}</li></ol>
+  </section>
+
+  <section>
+   <div class="label">Sources</div>
+   <ul class="dash"><li>{{File name, pages read, date posted}}</li></ul>
+   <p class="note">Read by Dovetail AI and checked by a person on {{DATE_READ}}. Page references are to the PDF page. Items marked <span class="check">CHECK</span> could not be confirmed from the package. Always read addenda on the portal before you submit. This brief has no cost estimate and is not a bid; your own numbers decide the price.</p>
+  </section>
+
+  <div class="cta">
+   <div class="pitch">Dovetail <i>ai</i> reads the package so you can decide in ten minutes.</div>
+   <div class="contact">devin@getdovetailai.com · 250-319-7070 · getdovetailai.com</div>
+  </div>
+ </div>
+ <footer><span><b>Dovetail AI</b> · Bid Brief · {{TENDER_SHORT}}</span><span>Page 2 of 2</span></footer>
+</div>
+</body>
+</html>

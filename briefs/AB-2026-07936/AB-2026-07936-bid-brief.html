@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bid Brief · Cayley Subdivision Ph 3 Prequal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Dovetail AI brand tokens (from the Bid Desk flyer). Do not change these per brief. */
+:root{
+  --ink:#1A1814; --paper:#F4EFE6; --gold:#C8A661; --gold-dk:#9C7C3C; --tan:#E6D6B0;
+  --body:#3A352D; --muted:#6E675B; --muted2:#ADA491; --rule:rgba(26,24,20,.2);
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Onest","Helvetica Neue",Arial,sans-serif;
+}
+@page{size:Letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#d9d3c7}
+body{font-family:var(--sans);color:var(--body);font-size:10.2px;line-height:1.42;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:816px;height:1056px;background:var(--paper);margin:0 auto 24px;position:relative;overflow:hidden;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto;margin-bottom:0}
+@media print{html,body{background:var(--paper)}.page{margin:0}}
+.inner{position:absolute;inset:0 0 44px 0;padding:0 48px;display:flex;flex-direction:column}
+
+/* Header band */
+.band{background:var(--ink);color:var(--paper);margin:0 -48px;padding:22px 48px 20px;display:flex;gap:18px;align-items:stretch;position:relative}
+.band svg.mark{position:absolute;right:34px;top:0;height:100%;width:90px;opacity:.9}
+.band .txt{flex:1;padding-right:120px}
+.wordmark{font-family:var(--serif);font-size:17px;letter-spacing:.01em;color:var(--paper)}
+.wordmark i{color:var(--gold);font-style:italic}
+.kicker{font-size:9.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-top:10px}
+h1{font-family:var(--serif);font-weight:400;font-size:27px;line-height:1.12;color:var(--paper);margin-top:4px}
+.sub{color:var(--muted2);font-size:10.5px;margin-top:6px}
+.band.slim{padding:14px 48px 12px}
+.band.slim h1{font-size:18px;margin-top:2px}
+.band.slim svg.mark{width:56px}
+
+/* Facts strip */
+.facts{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid var(--rule);margin:0 -48px;padding:0 48px;background:var(--tan)}
+.facts div{padding:9px 10px 8px 0;border-right:1px solid var(--rule);margin-right:10px}
+.facts div:last-child{border-right:0;margin-right:0}
+.facts b{display:block;font-size:8.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dk)}
+.facts span{display:block;font-family:var(--serif);font-size:13.5px;color:var(--ink);line-height:1.2;margin-top:2px}
+.facts em{font-style:normal;font-size:9px;color:var(--muted)}
+
+/* Sections */
+section{margin-top:13px}
+.label{font-size:9.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dk);display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.label:after{content:"";flex:1;height:1px;background:var(--rule)}
+.lede{font-family:var(--serif);font-size:14px;line-height:1.35;color:var(--ink)}
+p+p{margin-top:4px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+ol.num{list-style:none;counter-reset:n}
+ol.num li{counter-increment:n;position:relative;padding-left:20px;margin-top:4px}
+ol.num li:before{content:counter(n);position:absolute;left:0;top:0;font-family:var(--serif);font-size:13px;line-height:1.1;color:var(--gold-dk)}
+ol.num li b{color:var(--ink)}
+ul.dash{list-style:none}
+ul.dash li{position:relative;padding-left:12px;margin-top:2px}
+ul.dash li:before{content:"";position:absolute;left:0;top:6px;width:6px;height:1px;background:var(--gold-dk)}
+.ref{color:var(--muted);font-size:8.8px;white-space:nowrap}
+.check{display:inline-block;font-size:8px;font-weight:700;letter-spacing:.1em;color:var(--paper);background:var(--gold-dk);padding:0 4px;border-radius:2px;vertical-align:1px}
+
+/* Tables */
+table{width:100%;border-collapse:collapse}
+th{font-size:8.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:left;padding:3px 6px 3px 0;border-bottom:1px solid var(--ink)}
+td{padding:4px 6px 4px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td.w{font-family:var(--serif);font-size:13px;color:var(--ink);white-space:nowrap;width:44px}
+td.k{color:var(--ink);font-weight:600;width:34%}
+
+/* Fit self-check (outreach mode) */
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--rule);background:#fff8}
+.fit>div{padding:9px 12px}
+.fit>div+div{border-left:1px solid var(--rule)}
+.fit h4{font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:3px}
+.fit .yes h4{color:#4E6B3A}.fit .no h4{color:#8A3B2E}
+.fit li{list-style:none;position:relative;padding-left:15px;margin-top:2px}
+.fit .yes li:before{content:"\2713";position:absolute;left:0;color:#4E6B3A;font-weight:700}
+.fit .no li:before{content:"\2715";position:absolute;left:0;color:#8A3B2E;font-weight:700}
+
+/* The call (client mode only) */
+.call{display:flex;gap:16px;align-items:center;border:1px solid var(--ink);padding:10px 14px;background:#fff8}
+.call .verdict{font-family:var(--serif);font-size:22px;color:var(--ink);white-space:nowrap}
+.call .score{font-family:var(--serif);font-size:30px;color:var(--gold-dk);white-space:nowrap}
+.call .score small{font-size:13px;color:var(--muted)}
+
+/* Questions box */
+.qs{background:var(--ink);color:var(--paper);padding:10px 14px 11px;margin-top:5px}
+.qs .due{font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:2px}
+.qs ol.num li:before{color:var(--gold)}
+.qs ol.num li b{color:var(--paper)}
+.qs .ref{color:var(--muted2)}
+
+/* CTA + footer */
+.cta{margin-top:auto;border-top:1px solid var(--ink);padding-top:8px;display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.cta .pitch{font-family:var(--serif);font-size:13px;color:var(--ink)}
+.cta .pitch i{color:var(--gold-dk)}
+.cta .contact{font-size:9.5px;color:var(--muted);text-align:right;white-space:nowrap}
+.note{font-size:8.6px;color:var(--muted);margin-top:5px;line-height:1.35}
+footer{position:absolute;left:48px;right:48px;bottom:16px;display:flex;justify-content:space-between;font-size:8.5px;color:var(--muted);letter-spacing:.04em;border-top:1px solid var(--rule);padding-top:6px}
+footer b{color:var(--gold-dk);font-weight:600}
+</style>
+</head>
+<body>
+<div class="page">
+ <div class="inner">
+  <div class="band">
+   <svg class="mark" preserveAspectRatio="none" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg"><path d="M 110 0 L 110 90 L 145 72 L 145 148 L 110 130 L 110 220" stroke="#C8A661" stroke-width="1.4" fill="none" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+   <div class="txt">
+    <div class="wordmark">Dovetail <i>ai</i></div>
+    <div class="kicker">Bid Brief · Prequalification</div>
+    <h1>Hamlet of Cayley Subdivision Phase 3</h1>
+    <div class="sub">Foothills County (consultant McElhanney) · Cayley, AB · APC AB-2026-07936 · Read Dec 10, 2026</div>
+   </div>
+  </div>
+
+  <div class="facts">
+   <div><b>Closes</b><span>Fri Dec 18</span><em>2:00 pm, by email</em></div>
+   <div><b>Questions by</b><span>Tue Dec 15</span><em>4:00 pm, Cyril Mitchell</em></div>
+   <div><b>Site visit</b><span>None listed</span><em>Prequal stage</em></div>
+   <div><b>Owner's estimate</b><span>Not published</span><em>Tender comes later</em></div>
+   <div><b>Build window</b><span>Feb to Aug 2027</span><em>Award Feb 11, done Aug 1</em></div>
+  </div>
+
+  <section>
+   <div class="label">In one paragraph</div>
+   <p class="lede">Foothills County will pre-qualify up to 8 prime contractors to finish a half-built hamlet subdivision: watermain and sanitary repairs and installs, grading, gravels, curb, sidewalk and paving. This is the gate to the January tender. Miss Dec 18 and you cannot bid. Half the points go to the people you name, so it suits a firm that can commit a PM and super through August.</p>
+  </section>
+
+  <section>
+   <div class="label">Is it a fit for you?</div>
+   <div class="fit">
+    <div class="yes"><h4>Worth a look if you</h4><ul>
+     <li>Finished 3 deep utility and road jobs as prime since late 2023 <span class="ref">s.5.2.3 p.8</span></li>
+     <li>Can name a PM and super who stay until completion <span class="ref">s.5.2.2 p.8</span></li>
+     <li>Hold a full COR, $5M liability and ARHCA membership <span class="ref">s.7.2.1 p.11</span></li>
+     <li>Know who your subs will be today <span class="ref">s.6.1 p.9</span></li>
+    </ul></div>
+    <div class="no"><h4>Probably a pass if you</h4><ul>
+     <li>Hold SECOR or a TLC only. Not accepted <span class="ref">s.7.2.1 p.11</span></li>
+     <li>Were mostly a sub, not the prime, on recent work <span class="ref">s.5.2.3 p.8</span></li>
+     <li>Can't carry 50% performance and 50% L&amp;M bonds <span class="ref">s.7.2.2 p.11</span></li>
+     <li>Have had disputes or claims on Foothills County jobs <span class="ref">s.6.1 p.8</span></li>
+    </ul></div>
+   </div>
+  </section>
+
+  <section>
+   <div class="label">How the owner picks</div>
+   <table>
+    <tr><th>Weight</th><th>Criterion</th><th>What it means for you</th></tr>
+    <tr><td class="w">Gate</td><td class="k">8 pass/fail items <span class="ref">s.6.1.2 p.9-10</span></td><td>Miss one form or proof and you are out before scoring. List on page 2.</td></tr>
+    <tr><td class="w">50</td><td class="k">Key individuals and team <span class="ref">s.6.1.3 p.10</span></td><td>Resumes for corporate support, PM, super. The same people must stay through completion.</td></tr>
+    <tr><td class="w">40</td><td class="k">Relevant experience <span class="ref">s.6.1.3 p.10</span></td><td>3 projects as prime in 3 years, with original vs final price and the reason for any overrun.</td></tr>
+    <tr><td class="w">10</td><td class="k">Corporate profile <span class="ref">s.6.1.3 p.10</span></td><td>Two pages, maximum.</td></tr>
+   </table>
+  </section>
+
+  <section>
+   <div class="label">What decides this bid</div>
+   <ol class="num">
+    <li><b>Your people are the bid.</b> 50 of 100 points are the named team, scored by McElhanney and the County, and references get called. Put forward the crew lead you would actually send. <span class="ref">s.6.1 p.9</span></li>
+    <li><b>Your subs get locked in now.</b> Subs listed here must be kept at tender unless the County approves a swap in writing. List every sub you might use. <span class="ref">s.6.1 p.9</span></li>
+    <li><b>The owner is scoring your change orders.</b> Each reference needs original and final price, and the County can drop firms for "large numbers of claims". <span class="ref">s.5.2.3 p.8, s.6.1 p.8</span></li>
+   </ol>
+  </section>
+
+  <section>
+   <div class="label">Questions to send the owner</div>
+   <div class="qs">
+    <div class="due">Send by Tue Dec 15, 4:00 pm to cyril.mitchell@foothillscountyab.ca</div>
+    <ol class="num">
+     <li><b>Appendix B and C forms are not in the RFPQ PDF. Where can we get the editable versions?</b> <span class="ref">s.5.2.1 p.7, p.16</span></li>
+     <li><b>How much of the 2025 IFC scope is already built, and will the tender pay remedial work at unit rates?</b> <span class="ref">s.2 p.4</span></li>
+     <li><b>Will the May 21, 2025 McElhanney geotech report be issued with the tender?</b> <span class="ref">dwg C-401 p.38</span></li>
+    </ol>
+   </div>
+  </section>
+
+  <div class="cta">
+   <div class="pitch">Want a brief like this on every tender you look at? <i>That is what Bid Desk does.</i></div>
+   <div class="contact">devin@getdovetailai.com · 250-319-7070 · getdovetailai.com</div>
+  </div>
+ </div>
+ <footer><span><b>Dovetail AI</b> · Bid Brief · Cayley Subdivision Ph 3 Prequal</span><span>Page 1 of 2</span></footer>
+</div>
+
+<div class="page">
+ <div class="inner">
+  <div class="band slim">
+   <svg class="mark" preserveAspectRatio="none" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg"><path d="M 110 0 L 110 90 L 145 72 L 145 148 L 110 130 L 110 220" stroke="#C8A661" stroke-width="1.4" fill="none" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+   <div class="txt"><div class="kicker">The reference</div><h1>Cayley Subdivision Ph 3 Prequal</h1></div>
+  </div>
+
+  <section>
+   <div class="label">The job in five lines</div>
+   <ol class="num">
+    <li>Prime contractor for everything, including traffic accommodation and erosion and sediment control. <span class="ref">s.2.2 p.4-5</span></li>
+    <li>Install, repair and replace PVC watermain, valves and hydrants; replace PEX services and curb stops; test and commission. <span class="ref">s.2.2 p.5</span></li>
+    <li>Install, repair and replace PVC sanitary mains, services, manholes and cleanouts; flush, CCTV and commission. <span class="ref">s.2.2 p.5</span></li>
+    <li>Earthworks, subgrade, 80 mm sub-base and 20 mm base gravel, CSP culverts and grass swales. <span class="ref">s.2.2 p.5</span></li>
+    <li>Concrete curb, gutter and sidewalk; Mix A road paving, Mix B lane aprons; landscaping and utility coordination. <span class="ref">s.2.2 p.5</span></li>
+   </ol>
+  </section>
+
+  <div class="cols">
+   <section>
+    <div class="label">Key dates</div>
+    <table>
+     <tr><td class="k">Advertised</td><td>Dec 3, 2026 <span class="ref">s.3 p.5</span></td></tr>
+     <tr><td class="k">Questions close</td><td>Dec 15, 4:00 pm <span class="ref">s.4.3 p.6</span></td></tr>
+     <tr><td class="k">Prequal closes</td><td>Dec 18, 2:00 pm <span class="ref">s.4.2 p.6</span></td></tr>
+     <tr><td class="k">Shortlist notified</td><td>Dec 23, 2026 <span class="ref">s.3 p.5</span></td></tr>
+     <tr><td class="k">Tender issued</td><td>Jan 5, 2027 <span class="ref">s.3 p.5</span></td></tr>
+     <tr><td class="k">Tender closes</td><td>Jan 21, 2027 <span class="ref">s.3 p.5</span></td></tr>
+     <tr><td class="k">Award</td><td>Feb 11, 2027 <span class="ref">s.3 p.5</span></td></tr>
+     <tr><td class="k">Completion</td><td>Aug 1, 2027 <span class="ref">s.3 p.5</span></td></tr>
+    </table>
+   </section>
+   <section>
+    <div class="label">How to submit</div>
+    <ul class="dash">
+     <li>One signed package by email to cyril.mitchell@foothillscountyab.ca <span class="ref">s.4.2 p.6</span></li>
+     <li>Subject: "RFPQ Hamlet of Cayley Subdivision Phase 3" <span class="ref">s.4.2 p.6</span></li>
+     <li>Use the s.5.2 headings, in the same order. One submission per firm. <span class="ref">s.5.1 p.7</span></li>
+     <li>Amend by email before close, subject ending "- Amendment" <span class="ref">s.4.5 p.6-7</span></li>
+     <li>Addenda are posted on APC only. Acknowledge them all. <span class="ref">s.4.4 p.6</span></li>
+     <li>Closed opening, no public results <span class="ref">s.4.2 p.6</span></li>
+    </ul>
+   </section>
+  </div>
+
+  <div class="cols">
+   <section>
+    <div class="label">Bonding and insurance</div>
+    <ul class="dash">
+     <li>Now: proof of bonding capacity, naming your surety <span class="ref">s.7.2.1 p.11</span></li>
+     <li>Now: $5M liability per occurrence <span class="ref">s.7.2.1 p.11</span></li>
+     <li>At tender: bid bond, plus consent of surety for 50% performance and 50% L&amp;M bonds <span class="ref">s.7.2.2 p.11</span></li>
+    </ul>
+   </section>
+   <section>
+    <div class="label">Mandatory forms and proofs</div>
+    <ul class="dash">
+     <li>Contractor Prequal Form (App. B) and Sub Prequal Form (App. C) <span class="check">CHECK</span> not in PDF <span class="ref">p.16</span></li>
+     <li>Full COR from ACSA (SECOR/TLC not accepted), WCB clearance <span class="ref">s.7.2.1 p.11</span></li>
+     <li>ARHCA membership, 3 prime projects in 3 years <span class="ref">s.6.1.2 p.10</span></li>
+     <li>Subs over $25K must be named <span class="ref">s.5.2.2 p.8</span></li>
+    </ul>
+   </section>
+  </div>
+
+  <section>
+   <div class="label">Site conditions and what is unusual</div>
+   <ol class="num">
+    <li><b>It's a finish-and-fix job.</b> Part of the underground and earthworks went in during 2026; some of it is deficient and must be repaired or replaced. Revised drawings come with the tender. <span class="ref">s.2 p.4</span></li>
+    <li><b>The drawings are for information only.</b> The 2025 IFC set (pages 17 to 42) shows the original design, not what is left. Don't take quantities from it. <span class="ref">App. A p.17</span></li>
+    <li><b>Live watermains.</b> Existing mains are in service and must stay that way, or you must provide temporary service. <span class="ref">dwg note 9 p.25</span></li>
+    <li><b>Find before you dig.</b> Expose all existing facilities by hand or hydrovac first. Groundwater elevation is listed as "not available" on the lot servicing sheet. <span class="ref">p.19, p.30</span></li>
+    <li><b>Road structure follows a geotech report that is not in the package</b> (Option B, McElhanney, May 21, 2025). <span class="check">CHECK</span> <span class="ref">dwg C-401 p.38</span></li>
+   </ol>
+  </section>
+
+  <section>
+   <div class="label">Sources</div>
+   <ul class="dash"><li>AB-2026-07936 Hamlet of Cayley Subdivision Ph 3 Prequalification_R1.pdf, 42 pages (RFPQ p.1-16, IFC drawings p.17-42). No addenda in the Drive package as of Dec 10. <span class="check">CHECK</span> APC before you submit.</li></ul>
+   <p class="note">Read by Dovetail AI and checked by a person on Dec 10, 2026. Page references are to the PDF page. Items marked <span class="check">CHECK</span> could not be confirmed from the package. Always read addenda on the portal before you submit. This brief has no cost estimate and is not a bid; your own numbers decide the price.</p>
+  </section>
+
+  <div class="cta">
+   <div class="pitch">Dovetail <i>ai</i> reads the package so you can decide in ten minutes.</div>
+   <div class="contact">devin@getdovetailai.com · 250-319-7070 · getdovetailai.com</div>
+  </div>
+ </div>
+ <footer><span><b>Dovetail AI</b> · Bid Brief · Cayley Subdivision Ph 3 Prequal</span><span>Page 2 of 2</span></footer>
+</div>
+</body>
+</html>
