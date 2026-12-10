@@ -30,14 +30,14 @@ Every email below is the one the firm published for that person or role on the p
 
 Good fits with no published email, so they're left off: Hamm Infrastructure (primary water mains, transmission pipelines), KLS Earthworks & Environmental (Rocky View utilities), Kaon Infrastructure (Olds, water pipelines).
 
-## Not sent, and why (22 plan-holders)
+## Not sent, and why (21 plan-holders)
 
 - **MCL Group Ltd.**: Notion marks it "Not a fit" (oilfield mix), but the repo send list has it as Tier A. Notion wins, so it's dropped. The repo list needs fixing.
 - **Whissell Contracting Ltd.**: gets the Jarvis Creek brief this week (one brief per firm).
 - **Alberta Paving Ltd.**: assigned to Redcliff, a paving fit rather than a waterline fit, and has an old Gmail draft waiting for you to delete.
 - **Standard General Calgary (Colas)**: national firm, excluded.
 - **IronCor Trucking Ltd**: trucking only, excluded.
-- **Not bidders (17)**: plan rooms and bid-data firms (denton, Stratum Innovations, Sidona, 11427725 Canada, Dodge, ConstructConnect, Calgary Construction Association, hpqzqets), a supplier (Iconix Waterworks), consultants (PME, Avodahtec, PBX Engineering), off-scope trades (Wellift, Titan Environmental Containment, Niagara Protective Coatings) and Aklar Security.
+- **Not bidders (16)**: plan rooms and bid-data firms (denton, Stratum Innovations, Sidona, 11427725 Canada, Dodge, ConstructConnect, Calgary Construction Association, hpqzqets), a supplier (Iconix Waterworks), consultants (PME, Avodahtec, PBX Engineering), off-scope trades (Wellift, Titan Environmental Containment, Niagara Protective Coatings) and Aklar Security.
 - **Rivermist zone**: no firm here is in the zone or competes in it. All are Alberta or out-of-province non-civil.
 
 ## Other flags
