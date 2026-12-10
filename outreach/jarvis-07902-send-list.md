@@ -42,3 +42,13 @@ Owner: Devin. No emails drafted. Every email needs the CASL footer (Dovetail's n
 | Northern Road Builders LP (La Crete) | Paul Driedger, Sr. Estimator | not on file | APC lists (name only) | 7 TEC bids since May | Needs a published email. |
 | Alberco Construction Ltd. (St. Albert) | Andrew Simonsmeier, owner | not on file | APC AB-2026-07088 | 200+ bridge projects | Needs a published email. |
 | Access BridgeWorks Inc. (St. Albert) | Operations Manager | operations@accessbridgeworks.com | APC 07987 list | Bridge rehab | It is a 41 Ave SW plan-holder. Better on that brief's list. |
+
+## Day 0 drafts (Dec 10, 2026), Gmail drafts only, nothing sent
+
+16 drafts in Devin's Gmail, each with AB-2026-07902-bid-brief.pdf attached and a [MAILING ADDRESS] placeholder in the CASL footer.
+
+Plan-holders (11): Formula, Fort Richmond, Saddle Valley, Plains (Curtis + Ishan), Whissell (Matthew + Chris), CTR, H Bar Rock, Site Resource Group, Surespan, Kichton, F11 Piling.
+
+Bridge firms that are not plan-holders (5): Bridgemen Services (shawn@), McKnight Enterprises (bmcknight@), TBL Construction (tblltd@telus.net), Northern Road Builders (info@), Access BridgeWorks (operations@).
+
+Skipped, no published business email (CASL): Alberco, Unsurpassable, Boss Bridgeworks.
