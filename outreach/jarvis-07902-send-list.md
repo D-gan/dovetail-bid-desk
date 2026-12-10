@@ -54,3 +54,10 @@ Bridge firms that are not plan-holders (4): Bridgemen Services (shawn@), McKnigh
 Skipped, no published business email (CASL): Alberco, Unsurpassable, Boss Bridgeworks.
 
 Removed: Access BridgeWorks draft deleted Dec 10. They are a Tier A plan-holder on 41 Ave SW 07987 and get that brief instead (one brief per firm this week).
+
+## Final check (Dec 10, before send)
+
+- All 15 drafts rebuilt with "Alberta Transportation and Economic Corridors (TEC)" spelled out in the first line, and the subject changed to "Bid Brief: Jarvis Creek bridge near Hinton, closes Jan 14" (no bare acronym). Old drafts deleted. Northern Road Builders opener changed to "You bid a lot of TEC work" (their bridge work isn't confirmed).
+- Recipients match this list. No prices, no em dashes, no Rivermist content. CASL footer and unsubscribe on every draft; [MAILING ADDRESS] still to fill.
+- Gmail Sent: no earlier mail to any of these domains. No other drafts to them.
+- Overlap: Bridgemen and TBL are also in the 41 Ave SW wave 2 (optional, not drafted there). ECRW list has no overlap.
