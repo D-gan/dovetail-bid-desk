@@ -61,3 +61,4 @@ Removed: Access BridgeWorks draft deleted Dec 10. They are a Tier A plan-holder 
 - Recipients match this list. No prices, no em dashes, no Rivermist content. CASL footer and unsubscribe on every draft; [MAILING ADDRESS] still to fill.
 - Gmail Sent: no earlier mail to any of these domains. No other drafts to them.
 - Overlap: Bridgemen and TBL are also in the 41 Ave SW wave 2 (optional, not drafted there). ECRW list has no overlap.
+- Dec 10, Devin approved: the 11 plan-holder drafts now say "I saw [firm] on the Interested Suppliers list on Alberta Purchasing Connection (APC)" instead of "plan-holder list". Rebuilt with the PDF, old drafts deleted. A Gmail search shows the PDF on all 15 drafts.
