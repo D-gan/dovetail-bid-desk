@@ -45,10 +45,12 @@ Owner: Devin. No emails drafted. Every email needs the CASL footer (Dovetail's n
 
 ## Day 0 drafts (Dec 10, 2026), Gmail drafts only, nothing sent
 
-16 drafts in Devin's Gmail, each with AB-2026-07902-bid-brief.pdf attached and a [MAILING ADDRESS] placeholder in the CASL footer.
+15 drafts in Devin's Gmail, each with AB-2026-07902-bid-brief.pdf attached and a [MAILING ADDRESS] placeholder in the CASL footer.
 
 Plan-holders (11): Formula, Fort Richmond, Saddle Valley, Plains (Curtis + Ishan), Whissell (Matthew + Chris), CTR, H Bar Rock, Site Resource Group, Surespan, Kichton, F11 Piling.
 
-Bridge firms that are not plan-holders (5): Bridgemen Services (shawn@), McKnight Enterprises (bmcknight@), TBL Construction (tblltd@telus.net), Northern Road Builders (info@), Access BridgeWorks (operations@).
+Bridge firms that are not plan-holders (4): Bridgemen Services (shawn@), McKnight Enterprises (bmcknight@), TBL Construction (tblltd@telus.net), Northern Road Builders (info@).
 
 Skipped, no published business email (CASL): Alberco, Unsurpassable, Boss Bridgeworks.
+
+Removed: Access BridgeWorks draft deleted Dec 10. They are a Tier A plan-holder on 41 Ave SW 07987 and get that brief instead (one brief per firm this week).
