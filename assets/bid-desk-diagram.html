@@ -1,132 +1,127 @@
 <!DOCTYPE html>
-<html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Oswald:wght@600;700&family=Barlow+Condensed:wght@600&display=block" rel="stylesheet">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bid Desk · Where a go/no-go call comes from</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Onest:wght@400;500;600;700&display=block" rel="stylesheet">
 <style>
-  html,body{margin:0;background:#faf8f4}
-  svg{display:block}
-  .hand{font-family:'Gochi Hand',cursive;fill:#111}
-  .stencil{font-family:'Oswald',sans-serif;font-weight:700;fill:#111;letter-spacing:1px}
-  .small{font-family:'Barlow Condensed',sans-serif;font-weight:600;fill:#555;letter-spacing:2px;font-size:17px}
-  .red{fill:#c8102e}
-</style></head>
+/* Dovetail AI brand tokens, same as the bid-brief template. */
+:root{
+  --ink:#1A1814; --paper:#F4EFE6; --gold:#C8A661; --gold-dk:#9C7C3C; --tan:#E6D6B0;
+  --body:#3A352D; --muted:#6E675B; --muted2:#ADA491; --rule:rgba(26,24,20,.2);
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Onest","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--paper)}
+body{font-family:var(--sans);color:var(--body)}
+.sheet{width:1228px;height:1536px;background:var(--paper);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.pad{padding:0 88px}
+
+/* Header band */
+.band{background:var(--ink);color:var(--paper);padding:62px 88px 56px;position:relative}
+.band svg.mark{position:absolute;right:70px;top:0;height:100%;width:190px}
+.wordmark{font-family:var(--serif);font-size:30px;letter-spacing:.01em}
+.wordmark i{color:var(--gold)}
+.kicker{font-size:17px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:34px}
+h1{font-family:var(--serif);font-weight:400;font-size:68px;line-height:1.06;margin-top:12px;max-width:820px}
+
+/* Sections */
+section{margin-top:84px}
+.label{display:flex;align-items:center;gap:18px;margin-bottom:28px}
+.label .n{font-family:var(--serif);font-size:44px;line-height:1;color:var(--gold-dk)}
+.label .t{font-size:17px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.label:after{content:"";flex:1;height:1px;background:var(--rule)}
+
+.flow{display:grid;grid-template-columns:1fr 62px 1.22fr 62px 1fr;align-items:stretch}
+.box{border:1.5px solid var(--ink);background:#fff8;height:190px;display:flex;flex-direction:column;justify-content:center;padding:0 24px}
+.box .h{font-family:var(--serif);font-size:31px;line-height:1.15;color:var(--ink)}
+.box .s{font-size:16px;line-height:1.4;color:var(--muted);margin-top:8px}
+.arrow{display:flex;align-items:center;justify-content:center}
+.arrow svg{width:44px;height:14px}
+
+/* Today: the slow box */
+.slow{background:repeating-linear-gradient(135deg,var(--tan) 0 2px,transparent 2px 13px),#fff8}
+.slow .tag{background:var(--paper);border:1px solid var(--rule);padding:12px 16px;align-self:flex-start}
+
+/* With Bid Desk: the hero box */
+.hero{background:var(--ink);border-color:var(--ink);position:relative;overflow:hidden}
+.hero .h{color:var(--paper)}
+.hero .h i{color:var(--gold)}
+.hero .s{color:var(--muted2)}
+.hero svg.mark{position:absolute;right:18px;top:0;height:100%;width:70px}
+.verdict{font-family:var(--sans)!important;font-size:24px!important;font-weight:700;letter-spacing:.06em;color:var(--ink)}
+.verdict span{color:var(--muted2);font-weight:400}
+
+/* Measure line and notes under the flow */
+.under{display:grid;grid-template-columns:1fr 62px 1.22fr 62px 1fr;margin-top:18px}
+.dim{grid-column:3;position:relative;height:64px;border-left:1.5px solid var(--gold-dk);border-right:1.5px solid var(--gold-dk)}
+.dim:before{content:"";position:absolute;left:0;right:0;bottom:12px;height:1.5px;background:var(--gold-dk)}
+.dim span{position:absolute;left:0;right:0;top:4px;text-align:center;font-family:var(--serif);font-style:italic;font-size:26px;color:var(--gold-dk)}
+.note{font-family:var(--serif);font-style:italic;font-size:25px;line-height:1.3;color:var(--gold-dk)}
+.note.r{grid-column:5;padding-top:4px}
+.note.c{grid-column:2 / 5;text-align:center}
+
+/* Rules strip */
+.rules{margin-top:auto;display:grid;grid-template-columns:repeat(3,1fr);background:var(--tan);border-top:1px solid var(--rule);padding:0 88px}
+.rules div{padding:30px 24px 30px 0;margin-right:24px;border-right:1px solid var(--rule)}
+.rules div:last-child{border-right:0;margin-right:0}
+.rules b{display:block;font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-dk)}
+.rules span{display:block;font-family:var(--serif);font-size:25px;line-height:1.2;color:var(--ink);margin-top:6px}
+footer{display:flex;justify-content:space-between;font-size:15px;color:var(--muted);letter-spacing:.04em;padding:20px 88px 26px;border-top:1px solid var(--rule)}
+footer b{color:var(--gold-dk);font-weight:600}
+</style>
+</head>
 <body>
-<svg id="s" width="1228" height="1536" viewBox="0 0 1228 1536" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="14" stroke="#bbb" stroke-width="2"/>
-    </pattern>
-    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
-      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
-    </marker>
-    <marker id="tick" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="12" markerHeight="12" orient="auto">
-      <line x1="2" y1="9" x2="8" y2="1" stroke="#111" stroke-width="1.5"/>
-    </marker>
-  </defs>
+<div class="sheet">
 
-  <rect width="1228" height="1536" fill="#faf8f4"/>
-  <!-- sheet borders -->
-  <rect x="38" y="38" width="1152" height="1460" fill="none" stroke="#111" stroke-width="4"/>
-  <rect x="53" y="53" width="1122" height="1430" fill="none" stroke="#111" stroke-width="1.5"/>
+ <div class="band">
+  <svg class="mark" preserveAspectRatio="none" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg"><path d="M 110 0 L 110 90 L 145 72 L 145 148 L 110 130 L 110 220" stroke="#C8A661" stroke-width="1.4" fill="none" stroke-linecap="square" vector-effect="non-scaling-stroke"/></svg>
+  <div class="wordmark">Dovetail <i>ai</i></div>
+  <div class="kicker">Bid Desk · How a tender gets read</div>
+  <h1>Where a go/no-go call comes from</h1>
+ </div>
 
-  <!-- title -->
-  <text class="hand" x="104" y="150" font-size="60">Where a bid or pass</text>
-  <text class="hand" x="104" y="218" font-size="60">call comes from</text>
+ <div class="pad">
+  <section>
+   <div class="label"><span class="n">1</span><span class="t">Today</span></div>
+   <div class="flow">
+    <div class="box"><div class="h">Tender package</div><div class="s">Specs, drawings, forms, addenda</div></div>
+    <div class="arrow"><svg viewBox="0 0 44 14"><path d="M0 7H36M30 1L38 7L30 13" stroke="#1A1814" stroke-width="2" fill="none"/></svg></div>
+    <div class="box slow"><div class="tag"><div class="h" style="font-size:29px">Estimator reads it all</div></div></div>
+    <div class="arrow"><svg viewBox="0 0 44 14"><path d="M0 7H36M30 1L38 7L30 13" stroke="#1A1814" stroke-width="2" fill="none"/></svg></div>
+    <div class="box"><div class="h">Estimator makes<br>the call</div></div>
+   </div>
+   <div class="under">
+    <div class="dim"><span>hours on every tender</span></div>
+    <div class="note r">The same hours,<br>even on a no-go</div>
+   </div>
+  </section>
 
-  <!-- ===== 1 TODAY ===== -->
-  <circle cx="137" cy="300" r="32" fill="none" stroke="#111" stroke-width="2.5"/>
-  <text class="stencil" x="137" y="313" font-size="32" text-anchor="middle">1</text>
-  <text class="stencil" x="193" y="314" font-size="38">TODAY</text>
-  <line x1="193" y1="324" x2="298" y2="324" stroke="#111" stroke-width="3"/>
-  <text class="small" x="1122" y="306" text-anchor="end">SCALE: N.T.S.</text>
+  <section>
+   <div class="label"><span class="n">2</span><span class="t">With Bid Desk</span></div>
+   <div class="flow">
+    <div class="box"><div class="h">Tender package</div><div class="s">Specs, drawings, forms, addenda</div></div>
+    <div class="arrow"><svg viewBox="0 0 44 14"><path d="M0 7H36M30 1L38 7L30 13" stroke="#1A1814" stroke-width="2" fill="none"/></svg></div>
+    <div class="box hero">
+     <div class="h">Bid Desk <i>reads it</i></div>
+     <div class="s">Every page, scored on your own rubric</div>
+    </div>
+    <div class="arrow"><svg viewBox="0 0 44 14"><path d="M0 7H36M30 1L38 7L30 13" stroke="#1A1814" stroke-width="2" fill="none"/></svg></div>
+    <div class="box"><div class="h">You reply<br>GO or NO-GO</div></div>
+   </div>
+   <div class="under">
+    <div class="note c">A go/no-go brief within 1 business day.<br>Every fact has a page reference.</div>
+   </div>
+  </section>
+ </div>
 
-  <rect x="104" y="355" width="271" height="145" fill="#fff" stroke="#111" stroke-width="2.5"/>
-  <text class="hand" x="240" y="408" font-size="30" text-anchor="middle">Tender package</text>
-  <text class="hand" x="240" y="446" font-size="24" text-anchor="middle">specs, drawings,</text>
-  <text class="hand" x="240" y="476" font-size="24" text-anchor="middle">forms, addenda</text>
-
-  <line x1="382" y1="428" x2="428" y2="428" stroke="#111" stroke-width="2.5" marker-end="url(#arr)"/>
-
-  <rect x="434" y="355" width="327" height="145" fill="url(#hatch)" stroke="#111" stroke-width="2.5"/>
-  <rect x="458" y="401" width="279" height="54" fill="#fff" stroke="#555" stroke-width="1.5"/>
-  <text class="hand" x="597" y="437" font-size="29" text-anchor="middle">Estimator reads it all</text>
-
-  <line x1="768" y1="428" x2="814" y2="428" stroke="#111" stroke-width="2.5" marker-end="url(#arr)"/>
-
-  <rect x="820" y="355" width="271" height="145" fill="#fff" stroke="#111" stroke-width="2.5"/>
-  <text class="hand" x="955" y="438" font-size="31" text-anchor="middle">Bid or pass</text>
-
-  <!-- dimension -->
-  <line x1="434" y1="522" x2="434" y2="582" stroke="#111" stroke-width="1.3"/>
-  <line x1="761" y1="522" x2="761" y2="582" stroke="#111" stroke-width="1.3"/>
-  <line x1="434" y1="571" x2="761" y2="571" stroke="#111" stroke-width="1.3" marker-start="url(#tick)" marker-end="url(#tick)"/>
-  <text class="hand" x="597" y="553" font-size="34" text-anchor="middle">hours, every tender</text>
-
-  <text class="hand red" x="822" y="552" font-size="30" transform="rotate(-3 822 552)">&#8593; same hours, even</text>
-  <text class="hand red" x="822" y="590" font-size="30" transform="rotate(-3 822 590)">on a pass</text>
-
-  <!-- ===== 2 WITH BID DESK ===== -->
-  <circle cx="137" cy="668" r="32" fill="none" stroke="#111" stroke-width="2.5"/>
-  <text class="stencil" x="137" y="681" font-size="32" text-anchor="middle">2</text>
-  <text class="stencil" x="193" y="682" font-size="38">WITH BID DESK</text>
-  <line x1="193" y1="692" x2="448" y2="692" stroke="#111" stroke-width="3"/>
-  <text class="small" x="1122" y="674" text-anchor="end">SCALE: N.T.S.</text>
-
-  <rect x="104" y="724" width="271" height="145" fill="#fff" stroke="#111" stroke-width="2.5"/>
-  <text class="hand" x="240" y="777" font-size="30" text-anchor="middle">Tender package</text>
-  <text class="hand" x="240" y="815" font-size="24" text-anchor="middle">specs, drawings,</text>
-  <text class="hand" x="240" y="845" font-size="24" text-anchor="middle">forms, addenda</text>
-
-  <line x1="382" y1="797" x2="428" y2="797" stroke="#111" stroke-width="2.5" marker-end="url(#arr)"/>
-
-  <path id="cloud" fill="none" stroke="#c8102e" stroke-width="2.5"/>
-  <rect x="434" y="724" width="329" height="145" fill="#111"/>
-  <text x="598" y="808" font-family="Gochi Hand" font-size="34" fill="#fff" text-anchor="middle">Bid Desk</text>
-
-  <!-- revision triangle -->
-  <path d="M783,676 L806,716 L760,716 Z" fill="#faf8f4" stroke="#c8102e" stroke-width="2.5"/>
-  <text class="stencil red" x="783" y="711" font-size="19" text-anchor="middle">1</text>
-
-  <line x1="768" y1="797" x2="814" y2="797" stroke="#111" stroke-width="2.5" marker-end="url(#arr)"/>
-
-  <rect x="820" y="724" width="271" height="145" fill="#fff" stroke="#111" stroke-width="2.5"/>
-  <text class="hand" x="955" y="787" font-size="30" text-anchor="middle">Estimator makes</text>
-  <text class="hand" x="955" y="825" font-size="30" text-anchor="middle">the call</text>
-
-  <text class="hand red" x="598" y="944" font-size="30" text-anchor="middle">2-page Bid Brief, every</text>
-  <text class="hand red" x="598" y="980" font-size="30" text-anchor="middle">fact with a page ref</text>
-
-  <!-- ===== title block ===== -->
-  <line x1="53" y1="1360" x2="1175" y2="1360" stroke="#111" stroke-width="2.5"/>
-  <line x1="478" y1="1360" x2="478" y2="1483" stroke="#111" stroke-width="1.5"/>
-  <line x1="727" y1="1360" x2="727" y2="1483" stroke="#111" stroke-width="1.5"/>
-  <line x1="976" y1="1360" x2="976" y2="1483" stroke="#111" stroke-width="1.5"/>
-
-  <text class="small" x="74" y="1396">NOTES</text>
-  <text class="hand" x="74" y="1430" font-size="26">No cost estimates. A person</text>
-  <text class="hand" x="74" y="1460" font-size="26">checks every brief.</text>
-
-  <text class="small" x="499" y="1396">SHEET</text>
-  <text class="stencil" x="499" y="1440" font-size="32">BD-01</text>
-
-  <text class="small" x="748" y="1396">REV</text>
-  <text class="stencil red" x="748" y="1440" font-size="32">&#916;1 LIVE</text>
-
-  <text class="small" x="997" y="1396">DRAWN</text>
-  <text class="stencil" x="997" y="1440" font-size="32">DOVETAIL</text>
-</svg>
-<script>
-  // scalloped revision cloud around the Bid Desk box
-  const x0=418,y0=708,x1=779,y1=885,r=13;
-  let d='';
-  function edge(ax,ay,bx,by){
-    const len=Math.hypot(bx-ax,by-ay), n=Math.round(len/(2*r)), dx=(bx-ax)/n, dy=(by-ay)/n;
-    for(let i=0;i<n;i++){
-      const px=ax+dx*(i+1), py=ay+dy*(i+1);
-      d+=`A ${r} ${r} 0 0 1 ${px.toFixed(1)} ${py.toFixed(1)} `;
-    }
-  }
-  d=`M ${x0} ${y0} `;
-  edge(x0,y0,x1,y0); edge(x1,y0,x1,y1); edge(x1,y1,x0,y1); edge(x0,y1,x0,y0);
-  document.getElementById('cloud').setAttribute('d',d+'Z');
-</script>
-</body></html>
+ <div class="rules">
+  <div><b>Pricing</b><span>No cost estimates. Your numbers stay yours.</span></div>
+  <div><b>Review</b><span>A person checks every brief before it goes out.</span></div>
+  <div><b>Decision</b><span>You make the call. We never submit a bid.</span></div>
+ </div>
+ <footer><span><b>Dovetail AI</b> · Bid Desk</span><span>BD-01</span></footer>
+</div>
+</body>
+</html>
