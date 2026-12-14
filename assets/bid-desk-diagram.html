@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Oswald:wght@600;700&family=Barlow+Condensed:wght@600&display=block" rel="stylesheet">
+<style>
+  html,body{margin:0;background:#faf8f4}
+  svg{display:block}
+  .hand{font-family:'Gochi Hand',cursive;fill:#111}
+  .stencil{font-family:'Oswald',sans-serif;font-weight:700;fill:#111;letter-spacing:1px}
+  .small{font-family:'Barlow Condensed',sans-serif;font-weight:600;fill:#555;letter-spacing:2px;font-size:17px}
+  .red{fill:#c8102e}
+</style></head>
+<body>
+<svg id="s" width="1228" height="1536" viewBox="0 0 1228 1536" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#bbb" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+    <marker id="tick" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="12" markerHeight="12" orient="auto">
+      <line x1="2" y1="9" x2="8" y2="1" stroke="#111" stroke-width="1.5"/>
+    </marker>
+  </defs>
+
+  <rect width="1228" height="1536" fill="#faf8f4"/>
+  <!-- sheet borders -->
+  <rect x="38" y="38" width="1152" height="1460" fill="none" stroke="#111" stroke-width="4"/>
+  <rect x="53" y="53" width="1122" height="1430" fill="none" stroke="#111" stroke-width="1.5"/>
+
+  <!-- title -->
+  <text class="hand" x="104" y="150" font-size="60">Where a bid or pass</text>
+  <text class="hand" x="104" y="218" font-size="60">call comes from</text>
+
+  <!-- ===== 1 TODAY ===== -->
+  <circle cx="137" cy="300" r="32" fill="none" stroke="#111" stroke-width="2.5"/>
+  <text class="stencil" x="137" y="313" font-size="32" text-anchor="middle">1</text>
+  <text class="stencil" x="193" y="314" font-size="38">TODAY</text>
+  <line x1="193" y1="324" x2="298" y2="324" stroke="#111" stroke-width="3"/>
+  <text class="small" x="1122" y="306" text-anchor="end">SCALE: N.T.S.</text>
+
+  <rect x="104" y="355" width="271" height="145" fill="#fff" stroke="#111" stroke-width="2.5"/>
+  <text class="hand" x="240" y="408" font-size="30" text-anchor="middle">Tender package</text>
+  <text class="hand" x="240" y="446" font-size="24" text-anchor="middle">specs, drawings,</text>
+  <text class="hand" x="240" y="476" font-size="24" text-anchor="middle">forms, addenda</text>
+
+  <line x1="382" y1="428" x2="428" y2="428" stroke="#111" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="434" y="355" width="327" height="145" fill="url(#hatch)" stroke="#111" stroke-width="2.5"/>
+  <rect x="458" y="401" width="279" height="54" fill="#fff" stroke="#555" stroke-width="1.5"/>
+  <text class="hand" x="597" y="437" font-size="29" text-anchor="middle">Estimator reads it all</text>
+
+  <line x1="768" y1="428" x2="814" y2="428" stroke="#111" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="820" y="355" width="271" height="145" fill="#fff" stroke="#111" stroke-width="2.5"/>
+  <text class="hand" x="955" y="438" font-size="31" text-anchor="middle">Bid or pass</text>
+
+  <!-- dimension -->
+  <line x1="434" y1="522" x2="434" y2="582" stroke="#111" stroke-width="1.3"/>
+  <line x1="761" y1="522" x2="761" y2="582" stroke="#111" stroke-width="1.3"/>
+  <line x1="434" y1="571" x2="761" y2="571" stroke="#111" stroke-width="1.3" marker-start="url(#tick)" marker-end="url(#tick)"/>
+  <text class="hand" x="597" y="553" font-size="34" text-anchor="middle">hours, every tender</text>
+
+  <text class="hand red" x="822" y="552" font-size="30" transform="rotate(-3 822 552)">&#8593; same hours, even</text>
+  <text class="hand red" x="822" y="590" font-size="30" transform="rotate(-3 822 590)">on a pass</text>
+
+  <!-- ===== 2 WITH BID DESK ===== -->
+  <circle cx="137" cy="668" r="32" fill="none" stroke="#111" stroke-width="2.5"/>
+  <text class="stencil" x="137" y="681" font-size="32" text-anchor="middle">2</text>
+  <text class="stencil" x="193" y="682" font-size="38">WITH BID DESK</text>
+  <line x1="193" y1="692" x2="448" y2="692" stroke="#111" stroke-width="3"/>
+  <text class="small" x="1122" y="674" text-anchor="end">SCALE: N.T.S.</text>
+
+  <rect x="104" y="724" width="271" height="145" fill="#fff" stroke="#111" stroke-width="2.5"/>
+  <text class="hand" x="240" y="777" font-size="30" text-anchor="middle">Tender package</text>
+  <text class="hand" x="240" y="815" font-size="24" text-anchor="middle">specs, drawings,</text>
+  <text class="hand" x="240" y="845" font-size="24" text-anchor="middle">forms, addenda</text>
+
+  <line x1="382" y1="797" x2="428" y2="797" stroke="#111" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <path id="cloud" fill="none" stroke="#c8102e" stroke-width="2.5"/>
+  <rect x="434" y="724" width="329" height="145" fill="#111"/>
+  <text x="598" y="808" font-family="Gochi Hand" font-size="34" fill="#fff" text-anchor="middle">Bid Desk</text>
+
+  <!-- revision triangle -->
+  <path d="M783,676 L806,716 L760,716 Z" fill="#faf8f4" stroke="#c8102e" stroke-width="2.5"/>
+  <text class="stencil red" x="783" y="711" font-size="19" text-anchor="middle">1</text>
+
+  <line x1="768" y1="797" x2="814" y2="797" stroke="#111" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="820" y="724" width="271" height="145" fill="#fff" stroke="#111" stroke-width="2.5"/>
+  <text class="hand" x="955" y="787" font-size="30" text-anchor="middle">Estimator makes</text>
+  <text class="hand" x="955" y="825" font-size="30" text-anchor="middle">the call</text>
+
+  <text class="hand red" x="598" y="944" font-size="30" text-anchor="middle">2-page Bid Brief, every</text>
+  <text class="hand red" x="598" y="980" font-size="30" text-anchor="middle">fact with a page ref</text>
+
+  <!-- ===== title block ===== -->
+  <line x1="53" y1="1360" x2="1175" y2="1360" stroke="#111" stroke-width="2.5"/>
+  <line x1="478" y1="1360" x2="478" y2="1483" stroke="#111" stroke-width="1.5"/>
+  <line x1="727" y1="1360" x2="727" y2="1483" stroke="#111" stroke-width="1.5"/>
+  <line x1="976" y1="1360" x2="976" y2="1483" stroke="#111" stroke-width="1.5"/>
+
+  <text class="small" x="74" y="1396">NOTES</text>
+  <text class="hand" x="74" y="1430" font-size="26">No cost estimates. A person</text>
+  <text class="hand" x="74" y="1460" font-size="26">checks every brief.</text>
+
+  <text class="small" x="499" y="1396">SHEET</text>
+  <text class="stencil" x="499" y="1440" font-size="32">BD-01</text>
+
+  <text class="small" x="748" y="1396">REV</text>
+  <text class="stencil red" x="748" y="1440" font-size="32">&#916;1 LIVE</text>
+
+  <text class="small" x="997" y="1396">DRAWN</text>
+  <text class="stencil" x="997" y="1440" font-size="32">DOVETAIL</text>
+</svg>
+<script>
+  // scalloped revision cloud around the Bid Desk box
+  const x0=418,y0=708,x1=779,y1=885,r=13;
+  let d='';
+  function edge(ax,ay,bx,by){
+    const len=Math.hypot(bx-ax,by-ay), n=Math.round(len/(2*r)), dx=(bx-ax)/n, dy=(by-ay)/n;
+    for(let i=0;i<n;i++){
+      const px=ax+dx*(i+1), py=ay+dy*(i+1);
+      d+=`A ${r} ${r} 0 0 1 ${px.toFixed(1)} ${py.toFixed(1)} `;
+    }
+  }
+  d=`M ${x0} ${y0} `;
+  edge(x0,y0,x1,y0); edge(x1,y0,x1,y1); edge(x1,y1,x0,y1); edge(x0,y1,x0,y0);
+  document.getElementById('cloud').setAttribute('d',d+'Z');
+</script>
+</body></html>
